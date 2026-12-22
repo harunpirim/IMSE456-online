@@ -1,0 +1,33 @@
+---
+title: "Studio 5 · Estimate time and cost"
+subtitle: "Individual exercise · Asynchronous online"
+week: 5
+---
+
+## Watch the TA worked example
+
+Review the [Week 5 lecture and notes](../weeks/week-05.qmd) and watch the TA demonstrate the method. The example is for practice. Submit your own work on the separate simulated case below.
+
+<!-- STUDIO -->
+
+## Your case
+
+The library has three independent work packages. Labor costs \$25 per hour. Fixed materials cost \$1,000 for the project. All estimates below are labor hours.
+
+| Work package | Optimistic | Most likely | Pessimistic |
+|:--|--:|--:|--:|
+| Request setup | 8 | 12 | 16 |
+| Notices | 12 | 20 | 28 |
+| Staff training | 4 | 8 | 12 |
+
+## Build your answer without AI
+
+1. Calculate expected hours for each package using (optimistic + 4 × most likely + pessimistic) / 6. Sum the expected hours.
+2. Price the labor, add materials and calculate a 15% contingency on that subtotal. Show the resulting total.
+3. Identify your assumptions and explain one reason actual effort could differ.
+
+## Submit one PDF
+
+Include the estimate table, cost calculation, assumptions, explanation and AI reconciliation.
+
+{{< include _submission.qmd >}}

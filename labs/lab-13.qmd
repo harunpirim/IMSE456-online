@@ -1,0 +1,27 @@
+---
+title: "Studio 13 · Lead a difficult decision"
+subtitle: "Individual exercise · Asynchronous online"
+week: 13
+---
+
+## Watch the TA worked example
+
+Review the [Week 13 lecture and notes](../weeks/week-13.qmd) and watch the TA demonstrate the method. The example is for practice. Submit your own work on the separate simulated case below.
+
+<!-- STUDIO -->
+
+## Your case
+
+The sponsor insists on a fixed launch date. The IT lead warns that testing is incomplete. Branch staff worry that training is inadequate. Each role has different information and authority. Use these fictional roles without contacting anyone.
+
+## Build your answer without AI
+
+1. Map the three roles by interest and influence. State each concern.
+2. Propose a decision process for the unresolved launch issue. Explain how you would surface disagreement and document the decision.
+3. Plan communication for each role. Specify audience, message, channel and timing.
+
+## Submit one PDF
+
+Include your stakeholder map, decision process, communication plan and AI reconciliation.
+
+{{< include _submission.qmd >}}

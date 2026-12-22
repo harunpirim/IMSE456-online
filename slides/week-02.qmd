@@ -1,0 +1,782 @@
+---
+title: "Week 2 — Organization Strategy and Project Selection"
+subtitle: "IMSE 456/656 · Larson Ch. 2"
+author: Harun Pirim
+week: 2
+---
+
+## {.center}
+
+> Organizations use projects to convert strategy into new products, services, and processes needed for success.
+
+::: {.aside}
+Larson & Gray, *Project Management: The Managerial Process*, 2024 Release, Ch. 2. Exposition reworded, figures redrawn.
+:::
+
+## Learning objectives
+
+| | |
+|---|---|
+| **LO 2-1** | Why a project manager needs the strategy |
+| **LO 2-2** | How projects carry the strategic direction |
+| **LO 2-3** | Why a priority system is needed at all |
+| **LO 2-4** | Three kinds of project |
+| **LO 2-5** | The phase gate model |
+
+## Learning objectives
+
+| | |
+|---|---|
+| **LO 2-6** | Financial and non-financial criteria |
+| **LO 2-7** | Multi-criteria selection models |
+| **LO 2-8** | An objective priority system |
+| **LO 2-9** | Managing the portfolio as a portfolio |
+
+# LO 2-1 · Why the strategy is your business
+
+::: {.aside}
+Following Larson & Gray, Ch. 2
+:::
+
+## Last week, and this week
+
+**Week 1:** what a project is, and how to manage it well.
+
+. . .
+
+**This week:** why *this* project and not another one.
+
+. . .
+
+A project executed flawlessly against the wrong objective is still waste.
+
+## Strategy only becomes visible as projects
+
+A strategy that stays in the plan changes nothing.
+
+It becomes real as new products, new services, new processes — and those arrive as projects.
+
+## Why the climate tightened the fit
+
+- Rapid technology change
+- Global competition
+- Financial uncertainty
+- Disease outbreaks
+
+Each shortens the time you have to notice your projects no longer serve your direction.
+
+## Two reasons you cannot outsource this
+
+**Make the right call when the plan runs out.**
+Every project throws up decisions the plan did not anticipate.
+
+. . .
+
+**Argue for the project.**
+Resources are contested. That case is made in the language of the organization's objectives, or not at all.
+
+# LO 2-2 · Carrying the strategic direction
+
+::: {.aside}
+Following Larson & Gray, Ch. 2
+:::
+
+## Integration assumes two things
+
+1. A strategic plan exists
+2. A process ranks projects by contribution to it
+
+. . .
+
+**Then:** shared focus · scarce resources well spent · better communication across projects
+
+## The four activities
+
+<figure class="slide-fig">
+<svg viewBox="0 0 760 452" role="img" aria-labelledby="smp-title" style="width:100%;height:470px">
+  <title id="smp-title">The four activities of the strategic management process, and the question each answers</title>
+  <defs>
+    <marker id="smp-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0F5A4B"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="#0F5A4B" stroke-width="1.6" marker-end="url(#smp-ar)">
+    <path d="M300,52 L196,86"/>
+    <path d="M420,52 L524,86"/>
+    <path d="M196,146 L320,182"/>
+    <path d="M524,146 L400,182"/>
+    <path d="M360,232 L360,268"/>
+    <path d="M360,318 L360,354"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="1.4" opacity="0.85">
+    <rect x="240" y="20" width="240" height="34" rx="4"/>
+    <rect x="96" y="86" width="200" height="60" rx="4"/>
+    <rect x="424" y="86" width="200" height="60" rx="4"/>
+    <rect x="240" y="182" width="240" height="50" rx="4"/>
+    <rect x="240" y="268" width="240" height="50" rx="4"/>
+  </g>
+  <rect x="240" y="354" width="240" height="50" rx="4" fill="#0F5A4B" opacity="0.12"/>
+  <rect x="240" y="354" width="240" height="50" rx="4" fill="none" stroke="#0F5A4B" stroke-width="2"/>
+  <g font-size="14" fill="currentColor" text-anchor="middle">
+    <text x="360" y="42" font-weight="600">Review and define the mission</text>
+    <text x="196" y="110">External environment —</text>
+    <text x="196" y="128">opportunities and threats</text>
+    <text x="524" y="110">Internal environment —</text>
+    <text x="524" y="128">strengths and weaknesses</text>
+    <text x="360" y="205" font-weight="600">Analyse and formulate</text>
+    <text x="360" y="222" font-weight="600">strategies</text>
+    <text x="360" y="291" font-weight="600">Set objectives to reach</text>
+    <text x="360" y="308" font-weight="600">the strategies</text>
+    <text x="360" y="377" font-weight="600">Implement strategies</text>
+    <text x="360" y="394" font-weight="600">through projects</text>
+  </g>
+  <g font-size="15" font-weight="700" fill="#0F5A4B" text-anchor="middle">
+    <text x="46" y="46">1</text>
+    <text x="46" y="212">2</text>
+    <text x="46" y="298">3</text>
+    <text x="46" y="384">4</text>
+  </g>
+  <g font-size="13" fill="currentColor" opacity="0.75" text-anchor="start">
+    <text x="648" y="46">What are</text>
+    <text x="648" y="62">we now?</text>
+    <text x="648" y="212">What do we</text>
+    <text x="648" y="228">intend to be?</text>
+    <text x="648" y="378">How do we</text>
+    <text x="648" y="394">get there?</text>
+  </g>
+</svg>
+</figure>
+
+::: {.aside}
+Redrawn from Larson & Gray, Ch. 2, strategic management process exhibit
+:::
+
+## A mission you can act on
+
+| Mission statement | |
+|---|---|
+| Provide hospital design services | tight |
+| Provide data mining and analysis services | tight |
+| Provide information technology services | loose |
+| Provide high-value products to our customers | loose |
+
+. . .
+
+A loose mission cannot settle an argument between two proposals — which is what a mission is for.
+
+## SMART objectives
+
+| | | |
+|---|---|---|
+| **S** | Specific | Target one thing, precisely |
+| **M** | Measurable | An indicator of progress |
+| **A** | Assignable | One person completes it |
+| **R** | Realistic | With the resources you have |
+| **T** | Time related | State when |
+
+::: {.aside}
+Reproduced from Larson & Gray, Ch. 2, Exhibit 2.1
+:::
+
+## The one that gets dropped
+
+**Assignable.**
+
+An objective owned by a department is owned by nobody.
+
+It will still be unmet at the review, with a good explanation attached.
+
+# LO 2-3 · Why a priority system
+
+::: {.aside}
+Following Larson & Gray, Ch. 2
+:::
+
+## Six symptoms of a disconnect
+
+- Frequent conflict between functional managers; trust erodes
+- Meetings called repeatedly to renegotiate priorities
+- People moved between projects as priorities shift
+- Nobody can say which projects matter
+- Several projects each, and ineffective on all of them
+- Resources are not adequate
+
+## The trap in the last one
+
+*Resources are not adequate* sounds like a budget problem.
+
+. . .
+
+If the cause is that too many projects were approved, more resources fund the same disorder at a larger scale.
+
+## Two biases that keep the pipeline full
+
+**Optimism bias** — expecting better outcomes than the record justifies.
+
+::: {.aside}
+Kahneman (2011), *Thinking, Fast and Slow*
+:::
+
+. . .
+
+**Uniqueness bias** — seeing yourself as more singular than you are.
+
+::: {.aside}
+Alicke & Govorun (2005); Suls & Wan (1987)
+:::
+
+## They compound
+
+Optimism bias makes the estimate flattering.
+
+Uniqueness bias explains away the evidence that it is flattering.
+
+. . .
+
+A priority system is partly a defence against your own judgement.
+
+## What portfolio management buys
+
+- Discipline in selection
+- Selection linked to strategic metrics
+- Common criteria, not politics or emotion
+- Resources aligned to direction
+- Risk balanced across projects
+- **Justification for killing projects**
+- Better communication on goals
+
+::: {.aside}
+Reproduced from Larson & Gray, Ch. 2, Exhibit 2.2
+:::
+
+# LO 2-4 · Three kinds of project
+
+::: {.aside}
+Following Larson & Gray, Ch. 2
+:::
+
+## Compliance · Operational · Strategic
+
+<figure class="slide-fig">
+<svg viewBox="0 0 700 300" role="img" aria-labelledby="cls-title" style="width:100%;height:400px">
+  <title id="cls-title">The three kinds of project an organization funds</title>
+  <ellipse cx="350" cy="150" rx="330" ry="138" fill="#0F5A4B" opacity="0.07"/>
+  <ellipse cx="350" cy="150" rx="330" ry="138" fill="none" stroke="currentColor" stroke-width="1.4" opacity="0.6"/>
+  <g fill="none" stroke="#0F5A4B" stroke-width="1.8">
+    <rect x="252" y="38" width="196" height="62" rx="4"/>
+    <rect x="120" y="176" width="196" height="62" rx="4"/>
+    <rect x="384" y="176" width="196" height="62" rx="4"/>
+  </g>
+  <g font-size="15" font-weight="600" fill="currentColor" text-anchor="middle">
+    <text x="350" y="64">Compliance</text>
+    <text x="350" y="84">(must do)</text>
+    <text x="218" y="202">Strategic</text>
+    <text x="218" y="222">projects</text>
+    <text x="482" y="202">Operational</text>
+    <text x="482" y="222">projects</text>
+  </g>
+</svg>
+</figure>
+
+::: {.aside}
+Redrawn from Larson & Gray, Ch. 2, project classification exhibit
+:::
+
+## Each is justified differently
+
+| Kind | Justified by |
+|---|---|
+| **Compliance / emergency** | The penalty for not doing it |
+| **Operational** | The saving or improvement |
+| **Strategic** | Contribution to the strategy |
+
+::: {.aside}
+Following Larson & Gray, Ch. 2
+:::
+
+## They cannot share a scale
+
+Rank all three on net present value and compliance work always loses.
+
+. . .
+
+That is not a finding about compliance work. It is a broken ranking.
+
+. . .
+
+**The fix:** decide the split between categories *before* ranking anything inside them.
+
+# LO 2-5 · The phase gate model
+
+::: {.aside}
+Following Larson & Gray, Ch. 2
+:::
+
+## A gate has three outcomes
+
+<figure class="slide-fig">
+<svg viewBox="0 0 760 272" role="img" aria-labelledby="gate-title" style="width:100%;height:330px">
+  <title id="gate-title">A gate has three possible outcomes: go, kill, or recycle</title>
+  <defs>
+    <marker id="gate-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0F5A4B"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="currentColor" stroke-width="1.4">
+    <rect x="30" y="98" width="150" height="54" rx="4"/>
+    <rect x="540" y="30" width="206" height="48" rx="4"/>
+    <rect x="540" y="176" width="206" height="48" rx="4"/>
+  </g>
+  <path d="M300,88 L390,88 L345,168 Z" fill="none" stroke="#0F5A4B" stroke-width="2"/>
+  <g fill="none" stroke="#0F5A4B" stroke-width="1.6" marker-end="url(#gate-ar)">
+    <path d="M180,125 L296,125"/>
+    <path d="M396,100 L534,58"/>
+    <path d="M372,146 L534,190"/>
+    <path d="M345,168 L345,230 L105,230 L105,156"/>
+  </g>
+  <g font-size="14" fill="currentColor" text-anchor="middle">
+    <text x="105" y="120" font-weight="600">Phase</text>
+    <text x="105" y="138">work and information</text>
+    <text x="345" y="112" font-weight="700" fill="#0F5A4B">Gate</text>
+    <text x="643" y="50" font-weight="600">Go</text>
+    <text x="643" y="70" font-size="13">proceed to the next phase</text>
+    <text x="643" y="196" font-weight="600">Kill</text>
+    <text x="643" y="216" font-size="13">cancel the project</text>
+  </g>
+  <g font-size="13" fill="#0F5A4B" font-weight="600" text-anchor="middle">
+    <text x="225" y="252">Recycle — revise and resubmit</text>
+  </g>
+</svg>
+</figure>
+
+::: {.aside}
+Redrawn from Larson & Gray, Ch. 2, phase gate exhibit
+:::
+
+## Six phases
+
+| Phase | The gate asks |
+|---|---|
+| 1 · Idea | Worth a proposal? |
+| 2 · Proposal | Does it clear the screen? |
+| 3 · Screening and selection | Funded, at what priority? |
+| 4 · Implementation plan | Does the plan hold up? |
+| 5 · Progress evaluation | Continue, or stop? |
+| 6 · Closure | Genuinely finished? |
+
+## Gate 4 · where hope meets numbers
+
+Once the preliminary proposal is approved, a manager and staff are assigned to build out the plan in full.
+
+. . .
+
+> Does the plan make sense? Do the numbers add up? Is it worth the risk? How much confidence is there in the plan?
+
+::: {.aside}
+The gate 4 questions, Larson & Gray, Ch. 2
+:::
+
+## Gate 5 · the one that gets skipped
+
+It exists so a project can be cancelled for poor performance or lost relevance.
+
+. . .
+
+Applied to work already underway, and already defended.
+
+. . .
+
+Scrutiny scales: a three-year DoD project reviews every six months; small projects need nothing heavier than a superior's approval.
+
+# LO 2-6 · What a project is worth
+
+::: {.aside}
+Following Larson & Gray, Ch. 2
+:::
+
+## Payback
+
+$$\text{Payback} = \frac{\text{Estimated cost}}{\text{Annual net cash inflow}}$$
+
+Quick · no discount rate needed · everyone understands it
+
+. . .
+
+**Blind twice:** ignores the time value of money, and everything after the cutoff.
+
+## Net present value
+
+$$\text{NPV} = -I_0 + \sum_{t=1}^{n} \frac{F_t}{(1+k)^t}$$
+
+Positive NPV: earns more than the required return.
+
+Negative NPV: it does not.
+
+## Two projects, \$180,000 each, 12%
+
+| Year | A | B |
+|---|---|---|
+| 1 | \$60,000 | \$90,000 |
+| 2 | \$70,000 | \$90,000 |
+| 3 | \$70,000 | \$10,000 |
+| 4 | \$50,000 | \$10,000 |
+
+## They disagree
+
+| | A | B |
+|---|---|---|
+| Payback | 2.71 years | **2.00 years** |
+| NPV at 12% | **+\$10,976** | −\$14,422 |
+
+. . .
+
+Both are correct. They answer different questions.
+
+## What payback cannot see
+
+B returns cash quickly and then stops.
+
+. . .
+
+A cash-poor firm may still choose B and be right to.
+
+. . .
+
+What it cannot do is choose B **believing B is the more valuable project**.
+
+## Non-financial criteria
+
+Firms fund thin-margin projects to:
+
+- Capture market share
+- Raise the barrier to a competitor
+- Build an enabler product that lifts other sales
+- Develop core technology for the next generation
+- Reduce dependence on an unreliable supplier
+- Head off regulation
+
+## And the discipline runs both ways
+
+Companies must be able to **say no to a profitable project outside the mission**.
+
+. . .
+
+Hard, because the case for it is concrete — real revenue, a real customer.
+
+The case against it is the abstraction the mission exists to protect.
+
+# LO 2-7 · Multi-criteria models
+
+::: {.aside}
+Following Larson & Gray, Ch. 2
+:::
+
+## Two kinds of criterion
+
+**Must objectives** — pass or fail. Never traded. A screen, not a contribution.
+
+. . .
+
+**Want objectives** — weighted 1–100, impact scored 0/1/2 against published definitions.
+
+## Published definitions are the point
+
+> 0 = does not address · 1 = opportunity to fix · 2 = urgent problem solved
+
+. . .
+
+Two people apply that to the same proposal and get the same score.
+
+"Rate the impact 0 to 2" does not.
+
+## A model
+
+| Want objective | Weight | Alpha | Beta | Gamma |
+|---|---|---|---|---|
+| Reduces unplanned downtime | 90 | 2 | 1 | 0 |
+| Opens a new customer segment | 70 | 0 | 2 | 2 |
+| Improves regulatory margin | 55 | 1 | 0 | 2 |
+| **Total** | | **235** | **230** | **250** |
+
+Gamma first, Alpha second, Beta third.
+
+## Now move one weight
+
+Downtime: 90 → 100
+
+| | Alpha | Beta | Gamma |
+|---|---|---|---|
+| **Total** | **255** | 240 | 250 |
+
+. . .
+
+**The ranking inverts.** Same proposals, same impact scores.
+
+## What that means
+
+A weighted model does not remove judgement.
+
+. . .
+
+It **relocates** judgement into the weights — written down, visible, arguable.
+
+. . .
+
+That is a real gain. But a total weighted score is not an objective fact.
+
+# LO 2-8 · The system in practice
+
+::: {.aside}
+Following Larson & Gray, Ch. 2
+:::
+
+## The proposal form
+
+Same questions of every candidate — which is what makes ranking possible.
+
+| Field | Why it earns its place |
+|---|---|
+| Impact of **not** doing it | Catches compliance work that scores nothing |
+| Three major risks | The only moment risk is cheap to admit |
+
+::: {.aside}
+Field structure follows Larson & Gray, Ch. 2, AVL proposal form exhibit
+:::
+
+## Risk, briefly and early
+
+| Risk | Probability | Impact |
+|---|---|---|
+| Government incentives curtailed | High | High |
+| Land use injunction | Medium | High |
+| Energy price decrease | Medium | Medium |
+| New import tax | Low | High |
+
+::: {.aside}
+Reproduced from Larson & Gray, Ch. 2, wind farm risk assessment exhibit
+:::
+
+## Two evaluations, not one
+
+<figure class="slide-fig">
+<svg viewBox="0 0 760 400" role="img" aria-labelledby="scr-title" style="width:100%;height:470px">
+  <title id="scr-title">The priority screening process, from proposal to project initiation</title>
+  <defs>
+    <marker id="scr-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0F5A4B"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="currentColor" stroke-width="1.4">
+    <rect x="266" y="46" width="230" height="58" rx="4"/>
+    <rect x="266" y="160" width="230" height="58" rx="4"/>
+    <rect x="266" y="274" width="230" height="50" rx="4"/>
+    <rect x="30" y="58" width="120" height="34" rx="4"/>
+    <rect x="612" y="58" width="128" height="34" rx="4"/>
+    <rect x="30" y="172" width="120" height="34" rx="4"/>
+    <rect x="612" y="172" width="128" height="34" rx="4"/>
+    <rect x="30" y="280" width="120" height="38" rx="4"/>
+  </g>
+  <g fill="none" stroke="#0F5A4B" stroke-width="1.6" marker-end="url(#scr-ar)">
+    <path d="M381,16 L381,42"/>
+    <path d="M266,75 L154,75"/>
+    <path d="M496,75 L608,75"/>
+    <path d="M381,104 L381,156"/>
+    <path d="M266,189 L154,189"/>
+    <path d="M496,189 L608,189"/>
+    <path d="M381,218 L381,270"/>
+    <path d="M266,299 L154,299"/>
+    <path d="M381,324 L381,362"/>
+  </g>
+  <g font-size="13" fill="currentColor" text-anchor="middle">
+    <text x="381" y="70">Priority team evaluates proposals</text>
+    <text x="381" y="88">and reviews portfolio balance</text>
+    <text x="381" y="184">Priority team evaluates the proposal</text>
+    <text x="381" y="202">with its implementation plan</text>
+    <text x="381" y="296">Charter issued, resources assigned</text>
+    <text x="90" y="80">Reject</text>
+    <text x="676" y="72">Return for more</text>
+    <text x="676" y="88">information</text>
+    <text x="90" y="194">Reject</text>
+    <text x="676" y="186">Return for more</text>
+    <text x="676" y="202">information</text>
+    <text x="90" y="296">Hold for</text>
+    <text x="90" y="312">resources</text>
+  </g>
+  <g font-size="13" font-weight="600" fill="#0F5A4B" text-anchor="middle">
+    <text x="381" y="12">Proposals</text>
+    <text x="381" y="378">Project initiated</text>
+  </g>
+  <g font-size="12" fill="currentColor" opacity="0.7" text-anchor="start">
+    <text x="392" y="134">Pursue</text>
+    <text x="392" y="248">Accept</text>
+  </g>
+</svg>
+</figure>
+
+::: {.aside}
+Redrawn from Larson & Gray, Ch. 2, screening process exhibit
+:::
+
+## Estimates get worse as they get detailed
+
+\$10 million becomes \$12 million. A key feature drops out.
+
+. . .
+
+Significant negative differences go up to senior management to decide whether it is still approved.
+
+. . .
+
+The system **expects** this and forces a second decision.
+
+## Keeping the system honest
+
+- Every significant project ranked, and the ranking **published**
+- Senior management actively supports it
+- **Going around it destroys it**
+- Review boards ask hard questions
+- Resources allocated explicitly, not as overload
+
+# LO 2-9 · The portfolio as a portfolio
+
+::: {.aside}
+Following Larson & Gray, Ch. 2
+:::
+
+## A project is judged in context
+
+Merits are assessed **within the context of the projects that already exist**.
+
+. . .
+
+Competing for the same skilled people · dispersed teams · time-to-market pressure · limited capital
+
+None of it is visible from inside a single project.
+
+## Senior management supplies two things
+
+**Criteria aligned to current strategy.**
+
+. . .
+
+**An annual balance decision** — say 20% compliance, 50% strategic, 30% operational — made *before* selection begins.
+
+## Governance and open information
+
+A governance team publishes every project's priority, status and open issues.
+
+. . .
+
+> Open communication discourages power plays.
+
+Influence works best unobserved.
+
+## The portfolio matrix
+
+<figure class="slide-fig">
+<svg viewBox="0 0 620 440" role="img" aria-labelledby="mtx-title" style="width:100%;height:470px">
+  <title id="mtx-title">The project portfolio matrix: technical feasibility against commercial value</title>
+  <g fill="none" stroke="currentColor" stroke-width="1.3" opacity="0.8">
+    <rect x="110" y="30" width="470" height="330"/>
+    <line x1="345" y1="30" x2="345" y2="360"/>
+    <line x1="110" y1="195" x2="580" y2="195"/>
+  </g>
+  <g font-size="17" font-weight="600" fill="currentColor" text-anchor="middle">
+    <text x="227" y="105">Bread and butter</text>
+    <text x="462" y="105">Pearl</text>
+    <text x="227" y="270">White elephant</text>
+    <text x="462" y="270">Oyster</text>
+  </g>
+  <g font-size="12" fill="currentColor" opacity="0.75" text-anchor="middle">
+    <text x="227" y="128">easy, modest value</text>
+    <text x="462" y="128">easy, high value</text>
+    <text x="227" y="293">hard, low value</text>
+    <text x="462" y="293">hard, high value</text>
+  </g>
+  <g fill="none" stroke="#0F5A4B" stroke-width="2">
+    <line x1="82" y1="352" x2="82" y2="38"/>
+    <line x1="118" y1="390" x2="572" y2="390"/>
+  </g>
+  <g fill="#0F5A4B">
+    <path d="M82,30 l-5,12 l10,0 z"/>
+    <path d="M580,390 l-12,-5 l0,10 z"/>
+  </g>
+  <g font-size="13" fill="currentColor">
+    <text x="42" y="200" text-anchor="middle" transform="rotate(-90 42 200)">Technical feasibility — how easy is it?</text>
+    <text x="345" y="416" text-anchor="middle">Commercial value if it succeeds — net present value</text>
+    <text x="118" y="378" font-size="12" opacity="0.7">Low</text>
+    <text x="572" y="378" font-size="12" opacity="0.7" text-anchor="end">High</text>
+    <text x="96" y="44" font-size="12" opacity="0.7">High</text>
+    <text x="96" y="352" font-size="12" opacity="0.7">Low</text>
+  </g>
+</svg>
+</figure>
+
+::: {.aside}
+Redrawn from Larson & Gray, Ch. 2, portfolio matrix exhibit; matrix originates with Matheson & Matheson (1998)
+:::
+
+## Where white elephants come from
+
+No organization funds one deliberately.
+
+. . .
+
+A white elephant is a pearl or an oyster that **stopped being viable while nobody was looking**.
+
+. . .
+
+It keeps its budget through the reputation it earned earlier.
+
+## Which is the argument for reviewing the portfolio
+
+Nothing inside a white elephant's own status report says *this quadrant has changed*.
+
+## The uncomfortable conclusion
+
+A highly ranked project can be deferred or refused if it upsets the balance of risk, resources and strategy.
+
+. . .
+
+The best-scoring proposal in the room is not automatically the one to fund.
+
+. . .
+
+And the person whose proposal is deferred did nothing wrong.
+
+# Case · Four proposals, two budgets
+
+## Northline Instruments
+
+\$1.4M envelope. Balance set last autumn: **30% compliance and operational, 70% strategic**.
+
+| | Proposal | Cost |
+|---|---|---|
+| **P1** | Sterilisation logging — new regulation, 14 months | \$380,000 |
+| **P2** | CNC controller replacement — saves \$95k/yr | \$300,000 |
+| **P3** | Wireless sensor line — NPV \$410k, unproven tech | \$620,000 |
+| **P4** | Brand refresh — no measurable return, CEO sponsor | \$160,000 |
+
+## The model's ranking
+
+**P3 · P2 · P4 · P1**
+
+. . .
+
+P1 scores almost nothing. It opens no market and improves no operation.
+
+. . .
+
+It is also not optional.
+
+## Individual practice
+
+[Studio 2](../labs/lab-02.qmd) includes the TA video and a separate case. Work through that case on your own before comparing your answer with AI.
+
+## Sources
+
+1. Larson, E. W., & Gray, C. F. *Project Management: The Managerial Process*, 2024 Release. McGraw Hill. Ch. 2.
+2. Kahneman, D. (2011). *Thinking, Fast and Slow*. Farrar, Straus and Giroux.
+3. Alicke, M. D., & Govorun, O. (2005). The better-than-average effect. In *The Self in Social Judgment*. Psychology Press.
+4. Suls, J., & Wan, C. K. (1987). In search of the false uniqueness effect. *J. Personality and Social Psychology*, 52(1), 211–217.
+5. Matheson, D., & Matheson, J. (1998). *The Smart Organization*. Harvard Business School Press.

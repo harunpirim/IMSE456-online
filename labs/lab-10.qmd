@@ -1,0 +1,35 @@
+---
+title: "Studio 10 · Reduce duration"
+subtitle: "Individual exercise · Asynchronous online"
+week: 10
+---
+
+## Watch the TA worked example
+
+Review the [Week 10 lecture and notes](../weeks/week-10.qmd) and watch the TA demonstrate the method. The example is for practice. Submit your own work on the separate simulated case below.
+
+<!-- STUDIO -->
+
+## Your case
+
+Use the [Studio 6 network](lab-06.qmd#your-case) with its normal durations, day-zero start and finish-to-start dependencies without lag. The pilot still needs both C and D. Reductions have linear incremental costs.
+
+| Activity | Predecessors | Normal days | Minimum days | Cost per day saved |
+|:--|:--|--:|--:|--:|
+| A | None | 2 | 1 | \$100 |
+| B | A | 4 | 2 | \$150 |
+| C | A | 3 | 2 | \$100 |
+| D | B | 2 | 1 | \$150 |
+| E | C and D | 2 | 1 | \$200 |
+
+## Build your answer without AI
+
+1. Find the normal project duration and the least-cost set of reductions that finishes by day 8.
+2. Show path durations and added cost after each reduction. Check for changes to the critical path and justify why your solution costs the least.
+3. Explain one practical risk of crashing. If the cost cap is \$200, propose an alternative and say whether it meets the target.
+
+## Submit one PDF
+
+Include the crash calculations, recommendation, risk, alternative and AI reconciliation.
+
+{{< include _submission.qmd >}}

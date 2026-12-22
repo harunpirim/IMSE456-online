@@ -1,0 +1,15 @@
+---
+title: "Week 16 · Course wrap-up"
+week: 16
+reading: ""
+release: null
+lecture-video: {url: "", transcript: ""}
+---
+
+<!-- WEEK -->
+
+## Review the course
+
+Trace a project from selection and scope through scheduling, control and [closeout](week-15.qmd). Which early assumption would most affect the final outcome? Revisit the [schedule](../schedule.qmd) to check your reasoning against the notes.
+
+There is no studio this week. Any further end-of-course arrangements are pending confirmation.

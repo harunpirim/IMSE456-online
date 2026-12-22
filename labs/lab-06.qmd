@@ -1,0 +1,36 @@
+---
+title: "Studio 6 · Build a schedule"
+subtitle: "Individual exercise · Asynchronous online"
+week: 6
+---
+
+## Watch the TA worked example
+
+Review the [Week 6 lecture and notes](../weeks/week-06.qmd) and watch the TA demonstrate the method. The example is for practice. Submit your own work on the separate simulated case below.
+
+<!-- STUDIO -->
+
+## Your case
+
+The pickup pilot starts on day zero. All dependencies are finish-to-start with no lag.
+
+| ID | Activity | Days | Predecessors |
+|:--|:--|--:|:--|
+| A | Define requirements | 2 | None |
+| B | Configure system | 4 | A |
+| C | Prepare notices | 3 | A |
+| D | Train staff | 2 | B |
+| E | Run pilot | 2 | C and D |
+
+## Build your answer without AI
+
+1. Draw the network. You may photograph or scan a sketch.
+2. Calculate early start, early finish, late start, late finish and slack for every activity.
+3. Identify the critical path and total duration.
+4. If C takes two extra days, does the finish change? Explain your answer and state your assumptions.
+
+## Submit one PDF
+
+Include the network, calculation table, critical path, duration, scenario answer, assumptions and AI reconciliation.
+
+{{< include _submission.qmd >}}

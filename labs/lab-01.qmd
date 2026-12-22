@@ -1,0 +1,28 @@
+---
+title: "Studio 1 · Project or operation?"
+subtitle: "Individual exercise · Asynchronous online"
+week: 1
+---
+
+## Watch the TA worked example
+
+Review the [Week 1 lecture and notes](../weeks/week-01.qmd) and watch the TA demonstrate the method. The example is for practice. Submit your own work on the separate simulated case below.
+
+<!-- STUDIO -->
+
+## Your case
+
+A library lends books daily. It plans to launch curbside pickup at two branches in eight weeks for at most \$8,000. Demand has risen, and privacy rules restrict the use of customer data. Two part-time staff members must adapt the barcode system and learn a new process. The sponsor wants an early trial and changes based on feedback. The launch date is fixed.
+
+## Build your answer without AI
+
+1. Distinguish the project from ongoing operations. Connect each of the five project characteristics to evidence in the case.
+2. Identify two external forces and explain how each affects the work.
+3. Map the four life-cycle phases to concrete actions.
+4. Explain where agile methods can help and what limits their use. Connect one technical challenge to one sociocultural challenge.
+
+## Submit one PDF
+
+Include a one-page decision brief covering these questions, followed by the AI reconciliation.
+
+{{< include _submission.qmd >}}

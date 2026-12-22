@@ -1,0 +1,27 @@
+---
+title: "Studio 3 · Culture and structure"
+subtitle: "Individual exercise · Asynchronous online"
+week: 3
+---
+
+## Watch the TA worked example
+
+Review the [Week 3 lecture and notes](../weeks/week-03.qmd) and watch the TA demonstrate the method. The example is for practice. Submit your own work on the separate simulated case below.
+
+<!-- STUDIO -->
+
+## Your case
+
+In a fictional library network, staff identify more closely with their branch than with the network. Most work is individual. Branches meet monthly to plan. Managers monitor service targets closely and approve exceptions. Staff can run small trials after approval. Promotions reward service quality more than individual output. People discuss disagreements in meetings. Leaders survey patrons but rarely consult external partners.
+
+## Build your answer without AI
+
+1. Use the ten culture dimensions in the chapter. For each, give a 1–5 rating with case evidence or mark the evidence insufficient. Explain which end of the scale represents each pole.
+2. Recommend an organizational structure for launching pickup across branches. Explain how two of your ratings affect that choice.
+3. Identify what additional evidence would change your judgment.
+
+## Submit one PDF
+
+Include a ten-row ratings and evidence table, your structure recommendation with reasoning and the AI reconciliation.
+
+{{< include _submission.qmd >}}

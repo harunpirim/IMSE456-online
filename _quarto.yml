@@ -1,0 +1,73 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - files/e-slim-tablet-wbs-smartsheet-import.xlsx
+    - files/project-proposal-form.xlsx
+    - files/week-09-resource-levelling.ipynb
+    - files/week-09-smartsheet-resource-workout.xlsx
+    - files/week-10-chapter-example-workbook.xlsx
+    - files/week-10-crashing-marimo.py
+    - files/week-10-crashing-workbook.xlsx
+    - files/week-10-crashing.ipynb
+    - files/week-11-evm-marimo.py
+    - files/week-11-evm-workbook.xlsx
+    - files/week-11-evm.ipynb
+    - files/week-12-burndown.xlsx
+    - files/week-12-product-backlog.xlsx
+    - files/week-12-sprint-backlog.xlsx
+    - files/week-13-stakeholder-register.xlsx
+    - files/week-14-streaming-bids.xlsx
+  render:
+    - index.qmd
+    - syllabus.qmd
+    - schedule.qmd
+    - studios.qmd
+    - ai.qmd
+    - "weeks/*.qmd"
+    - "slides/*.qmd"
+    - "labs/*.qmd"
+
+website:
+  title: "IMSE 456/656"
+  description: "Program and Project Management online — North Dakota State University"
+  site-url: https://harunpirim.github.io/IMSE456-online
+  repo-url: https://github.com/harunpirim/IMSE456-online
+  repo-actions: [issue]
+  favicon: images/favicon.png
+  navbar:
+    background: primary
+    left:
+      - href: index.qmd
+        text: Home
+      - href: syllabus.qmd
+        text: Syllabus
+      - href: schedule.qmd
+        text: Schedule
+      - href: studios.qmd
+        text: Studios
+      - href: ai.qmd
+        text: AI guidance
+    right:
+      - icon: github
+        href: https://github.com/harunpirim/IMSE456-online
+        aria-label: Course repository
+  page-footer:
+    left: "IMSE 456/656 · Program and Project Management · Asynchronous online"
+    center: "North Dakota State University"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      - cosmo
+      - styles.scss
+    toc: true
+    toc-depth: 3
+    code-copy: true
+    code-overflow: wrap
+    link-external-newwindow: false
+    email-obfuscation: javascript
+
+execute:
+  freeze: auto

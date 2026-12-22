@@ -1,0 +1,29 @@
+---
+title: "Studio 4 · Define the scope"
+subtitle: "Individual exercise · Asynchronous online"
+week: 4
+---
+
+## Watch the TA worked example
+
+Review the [Week 4 lecture and notes](../weeks/week-04.qmd) and watch the TA demonstrate the method. The example is for practice. Submit your own work on the separate simulated case below.
+
+<!-- STUDIO -->
+
+## Your case
+
+The library pickup pilot must let patrons request existing books, receive a pickup notice, collect the books at either branch and ask for help. Staff need training and a privacy review. The sponsor excludes home delivery and a new mobile app.
+
+The sponsor will judge success by whether both branches can process requests, patrons receive notices and staff can explain the procedure.
+
+## Build your answer without AI
+
+1. Write a scope statement covering the objective, deliverables, exclusions, constraints and acceptance criteria.
+2. Break the deliverables into a work breakdown structure (WBS) with at least two levels.
+3. Identify a possible scope change and explain how you would handle it.
+
+## Submit one PDF
+
+Include your scope statement, WBS, change response and AI reconciliation.
+
+{{< include _submission.qmd >}}

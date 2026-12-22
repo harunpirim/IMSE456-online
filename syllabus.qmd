@@ -1,0 +1,185 @@
+---
+title: "Syllabus"
+subtitle: "IMSE 456/656 · Program and Project Management · Asynchronous online"
+---
+
+## Course information
+
+IMSE 456/656, Program and Project Management, carries three credits. This section runs online and asynchronously.
+
+The instructor and contact details, term, release and due dates, time zone, remote TA contact, response window and office hours are pending confirmation.
+
+## Catalog description
+
+**IMSE 456. Program and Project Management. 3 Credits.** Integrated approaches to managing
+engineering, technology and business projects, addressing the project management lifecycle
+including initiating, planning, executing, controlling and closing. Additional topics include
+program management, portfolio management, and applying principles in a business environment.
+Prereq or Coreq: Junior standing. Dual-listing: IMSE 656.
+
+## How this course runs
+
+Use the [schedule](schedule.qmd) to find each lecture video, reading and slide deck. On studio weeks, watch the **separate TA video** for a worked example before attempting the new case on the [studio page](studios.qmd). Each video has a place for its accessible transcript. Pending recordings and transcripts are labeled.
+
+Complete all work independently. Case participants are simulated. You do not need to recruit a team or an outside partner. There is no group project. Any practice times in the materials are guidance only.
+
+### Individual studio submissions
+
+1. Build your own solution without AI and keep your first attempt.
+2. Ask an AI tool for a comparison. Check it against the case and course materials. Explain at least **two** decisions to keep, revise or reject a suggestion and why.
+3. Include the exercise deliverables, your reconciliation and an [AI acknowledgement](#how-to-disclose) in **one PDF**. Submit it to Blackboard by the posted deadline. Keep a copy.
+
+## Course description
+
+Project management as it is actually practised: the quantitative core — work breakdown, critical
+path, PERT, resource levelling, crashing, earned value — alongside adaptive delivery and flow
+metrics, with hybrid treated as the normal real-world case.
+
+The individual studios use AI after your first attempt. Your comparison should show how you checked the reasoning and the evidence.
+
+## Course objectives
+
+By the end of the course you can:
+
+1. Decide which delivery approach fits a given project and defend the choice against a specific alternative.
+2. Build and interpret the core quantitative artifacts: WBS, CPM network, PERT distribution, resource-levelled schedule, crash analysis, EVM report.
+3. Run the adaptive artifacts: product backlog, sprint mechanics, cumulative flow diagram, Little's Law.
+4. Read the evidence critically — distinguish a base rate from a vendor statistic.
+5. Diagnose a failing project and propose interventions ranked by expected effect, not by convention.
+6. Use AI to produce project artifacts, check them, and describe clearly where it helped and where it was wrong.
+
+### Additional expectations for students enrolled in IMSE 656
+
+The online section’s additional graduate expectations are pending confirmation.
+
+## Student learning outcomes and ABET contribution
+
+| # | Outcome | Contribution |
+|:-----|:---------------------------------------------------------------|:-----------------------------|
+| 1 | Identify, formulate, and solve complex engineering problems | high |
+| 2 | Apply engineering design to produce solutions meeting specified needs | average |
+| 3 | Communicate effectively with a range of audiences | very high |
+| 4 | Recognize ethical and professional responsibilities; make informed judgments | high |
+| 5 | Function effectively on a team | Online assessment under review |
+| 6 | Develop and conduct experimentation; analyze and interpret data | average |
+| 7 | Acquire and apply new knowledge using appropriate learning strategies | very high |
+
+## Textbook and sequence
+
+**Optional:** Larson &amp; Gray, *Project Management: The Managerial Process*, 2024 Release,
+McGraw Hill. Follow the [weekly sequence](schedule.qmd) for chapter references. The course introduces earned value before agile delivery, then returns to leadership, teams and outsourcing.
+
+## Resources and access
+
+Use the online notes and slides, a way to prepare and submit a PDF, and Blackboard. A spreadsheet can help with calculations. The examples include Smartsheet, Excel and Python notebooks. Tool demonstrations are separate from the individual submission requirements.
+
+If a tool, recording or transcript is inaccessible, contact the instructor. Details of alternative access are pending confirmation.
+
+## Evaluation and participation
+
+The course includes individual studio exercises. The grading criteria, assessment components and weights, grading scale, drop and late-work rules, and any exam arrangements are pending confirmation. Week 8 provides review material. It does not set an exam date or format.
+
+Follow the posted Blackboard deadlines when available. If an illness, family emergency or service obligation interrupts your work, contact the instructor as soon as possible.
+
+Veterans and student service members with special circumstances or who are activated are encouraged to notify the instructor as soon as possible and are encouraged to provide Activation Orders.
+
+## Americans with Disabilities Act statement
+
+Any students with disabilities or other special needs, who need special accommodations in this
+course, are invited to share these concerns or requests with the instructor and contact the
+[Center for Accessibility and Disability Services](https://www.ndsu.edu/accessibility-disability)
+as soon as possible.
+
+## Family Educational Rights and Privacy Act (FERPA) statement
+
+Your personally identifiable information and educational records as they relate to this course are
+subject to FERPA.
+
+This course maintains a public website. **No student names, grades, submitted work, or recordings
+of student voices are published there.** All graded material and individual feedback are handled
+through Blackboard.
+
+## Academic honesty
+
+The academic community is operated on the basis of honesty, integrity, and fair play. NDSU Policy
+335: Code of Academic Responsibility and Conduct applies to cases in which cheating, plagiarism, or
+other academic misconduct have occurred in an instructional context. Students found guilty of
+academic misconduct are subject to penalties, up to and possibly including suspension and/or
+expulsion. Student academic misconduct records are maintained by the Office of Registration and
+Records. Informational resources about academic honesty for students and instructional staff
+members can be found at [NDSU’s Academic Honesty and Integrity Policy](https://catalog.ndsu.edu/academic-policies/academic-honesty-integrity/).
+
+## Use of Generative Artificial Intelligence
+
+Use AI for comparison only after completing your own studio solution. Check the output against the case and course material, verify numerical results and write the reconciliation in your own words. See [AI guidance](ai.qmd) for study prompts and sources.
+
+AI is prohibited during quizzes and tests. The online tool list and access alternatives are pending confirmation.
+
+### How to disclose
+
+Include this acknowledgement in your studio PDF and in any other submission that uses AI.
+
+> **AI acknowledgement.** Tool used: [name]. What I used it for: [e.g. checking my draft WBS].
+> Prompt or transcript: [link or screenshot]. What I changed after reading its output: [edits].
+> What it got wrong: [or "nothing I found"].
+
+### Data, confidentiality and privacy
+
+Use fictional case data. Keep personal details, confidential information and other students’ work out of AI tools. Check shared transcripts and screenshots for sensitive information before submission.
+
+## Instructor use of AI — disclosure
+
+You are being asked to label, verify and own your AI use. The same standard applies to the person
+teaching you, so here is exactly how AI was used to build this course.
+
+**What AI did.** I used generative AI to help organize the course, draft and edit lecture notes and cases, develop studio materials and build this website.
+
+**What AI did not do, and will not do.**
+
+- **It does not grade you.** No AI system assigns or recommends a mark in this course.
+- **Your work is not uploaded to any third-party AI system**, for grading or for any other purpose.
+  Your submissions are educational records under FERPA and they stay in Blackboard.
+- **It does not decide anything.** Every sequencing choice, assessment weight, rubric criterion and
+  final grade is mine.
+
+**What I verify.** I check claims, calculations and citations in the course materials. The [source shelf](ai.qmd#the-source-shelf) lists references for your own checks.
+
+**Where you can see it.** This site is public and so is
+[the repository that builds it](https://github.com/harunpirim/IMSE456-online). If you want to see how a
+course is actually assembled, including the parts a model drafted, you can read the source. That
+transparency is the point: I am asking you to show your work, so I show mine.
+
+**If AI use in this course changes** — a new tool, a new use — it will be announced on Blackboard
+and this section updated. If you think something here was AI-generated and is wrong, tell me. You
+will be right often enough to make it worth asking, and finding it is exactly the skill this course
+is trying to build.
+
+## Code of ethics
+
+Students are expected to be familiar with the
+[NSPE Code of Ethics for Engineers](https://www.nspe.org/resources/ethics/code-ethics). The cases in Weeks 13 and 14 raise questions of confidentiality, scope and reporting integrity.
+
+## General policies
+
+NDSU is committed to following the General Policies detailed in the NDSU Bulletin relating to
+Student Behavior, Attendance, Privacy of Student Records, Equal Opportunity, Sexual Assault, Sexual
+Harassment, Consensual Relationships, Use of Alcohol and Other Drugs, and Campus Security.
+
+## Student athletes
+
+All student-athletes have signed the "Buckley" Amendment, which is required by the NCAA and which
+allows NDSU to see their grades to comply with the requirement for NCAA eligibility.
+
+## Well-being resources
+
+As a member of the NDSU community, resources are available should you need help dealing with
+adverse reactions to things happening in the world today.
+
+**On campus and remotely (telehealth):** Counseling Services 701-231-7671 · Disability Services
+701-231-8463 · Student Health Service 701-231-7331
+
+**In a crisis or emergency:** University Police 701-231-8998 · 911 · a hospital emergency room ·
+Prairie St. John's needs assessment 701-476-7216 (510 4th St. S.) · FirstLink Help Line
+1-800-273-8255 or 2-1-1 · Rape and Abuse Crisis Center 701-293-7273
+
+Course updates will appear in Blackboard and on the [schedule](schedule.qmd).

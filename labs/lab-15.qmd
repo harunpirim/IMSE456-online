@@ -1,0 +1,30 @@
+---
+title: "Studio 15 · Close and learn"
+subtitle: "Individual exercise · Asynchronous online"
+week: 15
+---
+
+## Watch the TA worked example
+
+Review the [Week 15 lecture and notes](../weeks/week-15.qmd) and watch the TA demonstrate the method. The example is for practice. Submit your own work on the separate simulated case below.
+
+<!-- STUDIO -->
+
+## Your case
+
+Both branches have launched the pickup pilot. The sponsor has accepted the service, but a privacy-test defect remains open with an assigned owner and a two-week target. The operations lead needs the procedure, access list and support contact. Staff report that early trials exposed confusing notices and that training took longer than planned.
+
+Use fictional roles. Omit real names and confidential information.
+
+## Build your answer without AI
+
+1. Prepare a closeout checklist distinguishing completed items from the open defect.
+2. List the handoff items, the owner role for each and the next action.
+3. Write three specific lessons. Support each with evidence and a recommendation for future work.
+4. Decide whether to close now or make closure conditional on resolving the open item. Explain why.
+
+## Submit one PDF
+
+Include the checklist, handoff list, lessons, closure decision and AI reconciliation.
+
+{{< include _submission.qmd >}}

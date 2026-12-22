@@ -1,0 +1,33 @@
+---
+title: "Studio 7 · Manage risk"
+subtitle: "Individual exercise · Asynchronous online"
+week: 7
+---
+
+## Watch the TA worked example
+
+Review the [Week 7 lecture and notes](../weeks/week-07.qmd) and watch the TA demonstrate the method. The example is for practice. Submit your own work on the separate simulated case below.
+
+<!-- STUDIO -->
+
+## Your case
+
+The library has identified three independent risks to the pickup pilot. These estimates are uncertain.
+
+| Risk | Probability | Cost impact |
+|:--|--:|--:|
+| System integration failure | 0.30 | \$1,200 |
+| Supplier delay | 0.20 | \$2,500 |
+| Staff absence | 0.40 | \$500 |
+
+## Build your answer without AI
+
+1. Create a risk register with cause, event, consequence, probability, impact, owner role and response. Label assumptions you make about causes or consequences.
+2. Calculate each expected monetary impact (probability × cost impact) and rank the risks.
+3. Justify a response for each risk. Explain one limitation of the ranking and identify a trigger for the highest-priority risk.
+
+## Submit one PDF
+
+Include the risk register, calculations, rationale, trigger and AI reconciliation.
+
+{{< include _submission.qmd >}}

@@ -1,0 +1,33 @@
+---
+title: "Studio 2 · Select a proposal"
+subtitle: "Individual exercise · Asynchronous online"
+week: 2
+---
+
+## Watch the TA worked example
+
+Review the [Week 2 lecture and notes](../weeks/week-02.qmd) and watch the TA demonstrate the method. The example is for practice. Submit your own work on the separate simulated case below.
+
+<!-- STUDIO -->
+
+## Your case
+
+A library can fund one proposal. It has yet to secure a driver for the outreach van. The library rates each criterion on a 1–5 scale.
+
+| Proposal | Service impact (0.40) | Feasibility (0.30) | Equity (0.30) |
+|:--|--:|--:|--:|
+| Pickup pilot | 4 | 3 | 4 |
+| Catalog refresh | 3 | 5 | 2 |
+| Outreach van | 5 | 2 | 5 |
+
+## Build your answer without AI
+
+1. Multiply the ratings by their weights, calculate the totals and rank all three proposals.
+2. Recommend one proposal. Explain how the driver constraint affects your decision.
+3. Test whether changing the feasibility weight changes the ranking. State all revised weights, keep their sum at 1 and compare the two rankings.
+
+## Submit one PDF
+
+Include the scoring matrix, sensitivity test, recommendation and AI reconciliation.
+
+{{< include _submission.qmd >}}

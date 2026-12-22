@@ -1,0 +1,795 @@
+---
+title: "Week 9 · Scheduling Resources and Costs"
+subtitle: "IMSE 456/656 · Larson Ch. 8"
+author: Harun Pirim
+week: 9
+---
+
+## {.center}
+
+> Project network times are not a schedule until resources have been assigned. Cost estimates are not a budget until they have been time-phased.
+
+*Clifford F. Gray, quoted in Larson & Gray, Ch. 8 [1]. Figures redrawn from the chapter. The conference's coordinators, costs and schedules are original to this course.*
+
+## What this week adds to the plan
+
+Weeks 4 to 7 produced a scope, a network, estimates and a risk register.
+
+. . .
+
+All of them assumed one thing: whoever an activity needs will be free on the day it starts.
+
+. . .
+
+This week asks what happens to the dates when that is false, and then lays the budget out over the dates that survive.
+
+## Learning objectives
+
+| | |
+|---|---|
+| **LO 8-1** | Time-constrained or resource-constrained |
+| **LO 8-2** | Kinds of resource constraint |
+| **LO 8-3** | Smooth demand on a time-constrained project |
+| **LO 8-4** | Level a resource-constrained project |
+| **LO 8-5** | How the software does it |
+
+## Learning objectives
+
+| | |
+|---|---|
+| **LO 8-6** | When not to split an activity |
+| **LO 8-7** | Assigning people to tasks |
+| **LO 8-8** | Multiproject scheduling problems |
+| **LO 8-9** | Why the budget must be time-phased |
+| **LO 8-10** | Build the time-phased baseline |
+
+# LO 8-1 · Time-constrained or resource-constrained
+
+::: {.aside}
+Following Larson & Gray, Ch. 8, Sections 8.1 to 8.3, Figures 8.1 and 8.2
+:::
+
+## The last planning step
+
+<figure>
+<img src="../images/week09/planning-process.svg" style="max-height:330px;width:auto;display:block;margin:0 auto" alt="Scope and WBS, project network, resource and cost scheduling, master plan, with risk management feeding each.">
+</figure>
+
+## Six words for the week
+
+| Term | Meaning |
+|---|---|
+| Resource | People, equipment or material an activity draws on while it runs |
+| Resource loading | How much of a resource every day of the schedule asks for |
+| Smoothing | Moving noncritical work inside its slack to flatten the load; the finish holds |
+| Levelling | Delaying work until the resource is free; the finish may move |
+| Resource link | A predecessor that exists only because the people are busy |
+| Time-phased budget | The cost of the schedule laid out week by week |
+
+## Five questions the network cannot answer
+
+- Will the people and equipment be enough, and free when needed?
+- Will outside contractors be required?
+- Are there resource dependencies the network does not show? A new critical path?
+- How much freedom is there to move resources?
+- Is the deadline still realistic?
+
+## Two ways the network is wrong about resources
+
+**Demand is uneven.** Peaks and valleys in who is needed each day. Remedy: **smoothing**, delay noncritical work inside its slack, finish date unchanged.
+
+. . .
+
+**Demand exceeds supply.** The peak needs people who do not exist. Remedy: **resource-constrained scheduling**, delay work until the resource is free, accept a later finish, make it as small as possible.
+
+## Smoothing and levelling side by side
+
+| | Smoothing | Levelling |
+|---|---|---|
+| Project is | Time-constrained | Resource-constrained |
+| What is fixed | The finish date | The resource limit |
+| What moves | Noncritical activities, inside slack | Any activity, as far as needed |
+| Goal | Flatter load, fewer peaks | Smallest delay that respects the limit |
+| Cost | Slack | Days |
+
+## A resource constraint changes the sequence, not the logic
+
+<figure>
+<img src="../images/week09/constraints.svg" style="max-height:470px;width:auto;display:block;margin:0 auto" alt="Four wedding tasks in parallel under technical constraints, and in series when one person does all three.">
+</figure>
+
+## Why not put resources in the network from the start?
+
+Availability is not known until a first schedule exists.
+
+. . .
+
+And without a resource-neutral schedule, nobody can see what the resources are costing.
+
+. . .
+
+The network is the baseline the price of a constraint is measured against.
+
+## The classification test
+
+*If the critical path slips, will resources be added to get back on schedule?*
+
+. . .
+
+**Yes:** time-constrained. The date is fixed; use resources efficiently.
+
+**No:** resource-constrained. The limit is fixed; minimise the delay.
+
+. . .
+
+The Week 4 priority matrix already holds the answer.
+
+## Everyone is at 140% in November
+
+The conference plan goes into scheduling software. The coordinators are assigned.
+
+The resource graph turns red: three coordinators needed at 167% for three days.
+
+A colleague's software release shows one analyst at 140% for all of November.
+
+. . .
+
+Both plans passed their critical-path review. What did that review assume?
+
+# LO 8-2 · Kinds of resource constraint
+
+::: {.aside}
+Following Larson & Gray, Ch. 8, Section 8.2
+:::
+
+## People, materials, equipment
+
+| Resource | Constrains through | Conference |
+|---|---|---|
+| People | Skills are not interchangeable; one person, one place | Three coordinators across B to I |
+| Materials | Delivery windows and lead times | Five printer days after the program is published |
+| Equipment | Type, size, quantity; shared with other projects | Two livestream kits for the whole university |
+
+## The pool is smaller than it looks
+
+The question is not how many livestream kits exist.
+
+. . .
+
+It is how many are free on the keynote's day.
+
+. . .
+
+A common resource pool, checked across every project, is the only way to know.
+
+# LO 8-3 · Smoothing a time-constrained project
+
+::: {.aside}
+Following Larson & Gray, Ch. 8, Section 8.4, Figure 8.3
+:::
+
+## The conference with coordinators and costs
+
+| ID | Activity | Pred. | Days | Coord. | Cost |
+|:-:|---|:-:|--:|--:|--:|
+| A | Approve event brief | — | 2 | 1 | $2,000 |
+| B | Contract venue | A | 5 | 2 | 30,000 |
+| C | Draft program | A | 6 | 1 | 6,000 |
+| D | Configure registration | B | 4 | 1 | 8,000 |
+| E | Confirm speakers | C | 8 | 2 | 12,000 |
+
+## The conference with coordinators and costs
+
+| ID | Activity | Pred. | Days | Coord. | Cost |
+|:-:|---|:-:|--:|--:|--:|
+| F | Recruit exhibitors | C | 5 | 2 | 2,500 |
+| G | Publish program | D, E | 3 | 1 | 3,000 |
+| H | Prepare on-site materials | F, G | 4 | 2 | 4,000 |
+| I | Complete rehearsal | H | 2 | 2 | 2,500 |
+| | **Total** | | | | **$70,000** |
+
+Week 6 network, Week 7 budget. Costs spread evenly over each activity's days.
+
+## How to build a loading chart
+
+1. Schedule every activity at its early start.
+2. For each day, list the activities in progress.
+3. Add their resource demands.
+4. Draw the total against the line of what is available.
+
+. . .
+
+Five minutes with the Week 6 table, and the first picture of the week's problem.
+
+## The conference, day by day
+
+| Day | 1–2 | 3–7 | 8 | 9–11 | 12–13 | 14–16 | 17–19 | 20–25 |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| In progress | A | B, C | C, D | D, E, F | E, F | E | G | H, then I |
+| Coordinators | 1 | 3 | 2 | **5** | 4 | 2 | 1 | 2 |
+
+Fifty-four coordinator-days of work over 25 days. Three people could do it at 72% utilisation, if the work were spread evenly. It is not.
+
+## Coordinators needed each day
+
+<figure>
+<img src="../images/week09/conference-load.svg" style="max-height:600px;width:auto;display:block;margin:0 auto" alt="Early-start load peaks at five on days 9 to 11; levelled to three coordinators the project finishes on day 27.">
+</figure>
+
+## Smoothing with four coordinators
+
+Peak of five on days 9 to 11: D, E and F together.
+
+. . .
+
+F has six days of slack. Delay it until D finishes on day 11.
+
+. . .
+
+Load falls to three on days 9 to 11, rises to four on days 12 to 16. F finishes day 16, inside its late finish of 19. Project still 25.
+
+## Smoothing, before and after
+
+| Day | 9–11 | 12–13 | 14–16 | 17–19 |
+|---|:-:|:-:|:-:|:-:|
+| Before: in progress | D, E, F | E, F | E | G |
+| Before: load | 5 | 4 | 2 | 1 |
+| After: in progress | D, E | E, F | E, F | G |
+| After: load | 3 | 4 | 4 | 1 |
+
+F moved from days 9–13 to days 12–16. Peak 5 became 4, F's slack 6 became 3, the finish stayed at 25.
+
+## The three goals of smoothing
+
+1. A lower peak.
+2. Fewer resources over the life of the project.
+3. Smaller swings from day to day.
+
+. . .
+
+The chapter's botanical garden cuts a backhoe peak from four to three the same way [1].
+
+## Smoothing spends slack
+
+F had six days of slack. Now it has three.
+
+. . .
+
+A slip in E that was absorbed before now delays the finish.
+
+. . .
+
+Level toward a flat profile and every activity becomes critical.
+
+# LO 8-4 · Levelling a resource-constrained project
+
+::: {.aside}
+Following Larson & Gray, Ch. 8, Section 8.4, Figures 8.4 and 8.5
+:::
+
+## Three coordinators, no fourth
+
+Days 9 to 11 need five. Something has to give.
+
+. . .
+
+Delay activities so that the limit holds every day, the logic is never broken, and the finish moves as little as possible.
+
+. . .
+
+Two learning assumptions: no splitting once started; the resource level does not change.
+
+## Why nobody solves it exactly
+
+The problem is combinatorial. A small network has thousands of feasible schedules.
+
+. . .
+
+Exact methods exist for small networks [3]. Real projects use **heuristics**: rules that build a good schedule fast without promising the best.
+
+## The parallel method
+
+Step through the schedule one period at a time.
+
+. . .
+
+In each period, list the activities whose predecessors are finished.
+
+. . .
+
+Rank them by the priority rule. Start as many as the limit allows. Delay the rest and recheck next period.
+
+## The parallel method, step by step
+
+1. Set t = 0. Compute each activity's late finish from the network.
+2. List the activities whose predecessors are all finished and that have not started.
+3. For each, slack = LF − t − duration. Sort by slack, then duration, then ID.
+4. Walk the list. Start an activity if its demand fits under the limit with what is already running; otherwise delay it.
+5. Advance t to the next day on which something finishes or something becomes eligible. Repeat until every activity has started.
+
+## The priority rule
+
+1. **Minimum slack**, recomputed as LF − now − duration
+2. then **smallest duration**
+3. then **lowest activity ID**
+
+. . .
+
+An activity that has waited past its late start has negative slack and goes to the front.
+
+## The chapter's example: seven activities, three programmers
+
+| ID | Prog. | Dur. | ES | LF | Slack | Pred. |
+|:-:|--:|--:|--:|--:|--:|:-:|
+| 1 | 2 | 2 | 0 | 2 | 0 | — |
+| 2 | 2 | 6 | 2 | 10 | 2 | 1 |
+| 3 | 2 | 4 | 2 | 6 | 0 | 1 |
+| 4 | 1 | 2 | 2 | 10 | 6 | 1 |
+| 5 | 1 | 2 | 6 | 10 | 2 | 3 |
+| 6 | 1 | 4 | 6 | 10 | 0 | 3 |
+| 7 | 1 | 2 | 10 | 12 | 0 | 2, 5, 6 |
+
+Values from Figure 8.4 [1]. Early-start load: 2, 2, 5, 5, 4, 4, 4, 4, 1, 1, 1, 1.
+
+## The chapter's example as a loading grid
+
+| Period | 0–1 | 2–3 | 4–5 | 6–7 | 8–9 | 10–11 | 12–13 |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| ES, running | 1 | 2, 3, 4 | 2, 3 | 2, 5, 6 | 6 | 7 | |
+| ES, people | 2 | **5** | **4** | **4** | 1 | 1 | |
+| Levelled, running | 1 | 3, 4 | 3 | 2, 6 | 2, 6 | 2, 5 | 7 |
+| Levelled, people | 2 | 3 | 2 | 3 | 3 | 3 | 1 |
+
+Three programmers available. The levelled grid never exceeds three and ends two periods later.
+
+## Six decisions
+
+| Period | Eligible, in priority order | Decision | Used |
+|:-:|---|---|:-:|
+| 0 | 1 | start 1 | 2 |
+| 2 | 3 (0), 2 (2), 4 (6) | start 3; delay 2; start 4 | 3 |
+| 4 | 2 (0) | 3 still running; delay 2 | 2 |
+| 6 | 2 (−2), 6 (0), 5 (2) | start 2, start 6; delay 5 | 3 |
+| 10 | 5 (−2) | start 5 | 3 |
+| 12 | 7 | start 7 | 1 |
+
+Finish 14 instead of 12. Two periods is the price of three programmers rather than five.
+
+## The conference with three coordinators
+
+| Day | Eligible (slack, need) | Decision | Used |
+|:-:|---|---|:-:|
+| 8 | E (0, 2), F (6, 2) | D running; start E; delay F | 3 |
+| 11 | F (3, 2) | E holds 2; delay F | 2 |
+| 16 | F (−2), G (0) | start F and G | 3 |
+| 21 | H | start H | 2 |
+| 25 | I | start I | 2 |
+
+. . .
+
+Finish day 27. F, comfortably noncritical in the network, set the finish.
+
+## What levelling does to the schedule
+
+- It consumes slack.
+- It can create a new critical sequence.
+- *Critical* now means resource-critical, not only logic-critical.
+
+. . .
+
+Next pass, each activity's priority rests on a slack figure the last pass changed.
+
+## Two coordinators: the rule, decision by decision
+
+| Day | Eligible (slack, need) | Decision | Running after |
+|:-:|---|---|---|
+| 2 | C (0, 1), B (5, 2) | start C; B would make 3, delay | C |
+| 8 | B (−1, 2), E (0, 2), F (6, 2) | start B; delay E and F | B |
+| 13 | E (−5, 2), D (−1, 1), F (1, 2) | start E; delay D and F | E |
+| 21 | D (−9, 1), F (−7, 2) | start D; delay F | D |
+| 25 | F (−11, 2), G (−9, 1) | start F; delay G | F |
+| 30 | G | start G | G |
+
+Then H on 33 and I on 37. Finish day 39.
+
+## The same two coordinators, a different order
+
+| Start | Activity | Running with | Load |
+|:-:|---|---|:-:|
+| 0 | A | | 1 |
+| 2 | B | | 2 |
+| 7 | C and D | | 2 |
+| 13 | E | | 2 |
+| 21 | F | | 2 |
+| 26 | G | | 1 |
+| 29 | H | | 2 |
+| 33 | I | | 2 |
+
+Finish day 35. Every predecessor respected, never above two. Found by trying all 26 feasible orders.
+
+## Two coordinators: heuristic versus optimal
+
+<figure>
+<img src="../images/week09/heuristic-optimum.svg" style="max-height:620px;width:auto;display:block;margin:0 auto" alt="Minimum-slack heuristic finishes day 39; the best of all precedence-feasible orders finishes day 35.">
+</figure>
+
+## Why the rule lost four days
+
+Day 2: B and C are both eligible.
+
+C has zero slack and needs one coordinator. B has five days of slack and needs two.
+
+. . .
+
+Minimum slack starts C. B must wait until C finishes on day 8, because B needs both people.
+
+. . .
+
+The optimum starts B first. Slack measures time, not resource weight.
+
+## Reading any levelled schedule
+
+Three checks, in this order:
+
+1. **Logic.** Does every activity start after all its predecessors finish?
+2. **Limit.** On every day, is the resource in use at or under what is available?
+3. **No splitting.** Does every activity run without interruption?
+
+. . .
+
+A schedule that passes all three is feasible. Whether it is good is a fourth question: how far did the finish move?
+
+## How good are heuristics?
+
+On benchmark problems, priority rules usually finish within a few percent of the optimum; the best modern heuristics within one or two [2].
+
+. . .
+
+On a small network with a tight limit the gap can be much larger. Here it is 4 days in 35.
+
+## Heuristic versus optimal, and the price of the difference
+
+Parallel method: day 39. Every feasible order tried: day 35.
+
+The sponsor's date is day 32. The venue charges $1,500 for each working day past it.
+
+. . .
+
+What is the price of the heuristic, in days and dollars? Would a third coordinator for a few days be cheaper?
+
+# LO 8-5 · How the software does it
+
+::: {.aside}
+Following Larson & Gray, Ch. 8, Section 8.5, Figures 8.6 to 8.10
+:::
+
+## Same ideas, more patience
+
+Compute the early-start load. Find the periods over the limit. Delay by a priority rule, usually slack, until the limit holds.
+
+. . .
+
+The chapter's medical records project: 45 days with unlimited engineers, 57 days with eight [1].
+
+. . .
+
+Twelve days is the price of a team of eight. The network alone never showed it.
+
+## Two cautions
+
+The software's answer is a heuristic answer. Good, fast, not necessarily best.
+
+. . .
+
+It is only as good as the demand data. An activity with no resource entered is an activity the software thinks is free.
+
+# LO 8-6 · Splitting
+
+::: {.aside}
+Following Larson & Gray, Ch. 8, Section 8.6
+:::
+
+## Why not split?
+
+Splitting stops an activity, moves its people, and brings them back later.
+
+. . .
+
+Every interruption has a shutdown and a restart: work left in a state someone must recover, people reloading what they were doing, often a different mix of people.
+
+. . .
+
+Effort goes up, quality goes down. Split only where the restart costs nothing.
+
+# LO 8-7 · Assigning people
+
+::: {.aside}
+Following Larson & Gray, Ch. 8, Section 8.7
+:::
+
+## Who runs it
+
+- Strongest people on the critical and riskiest activities.
+- One person, one concurrent activity where possible: switching is paid on every task.
+- Pair experience with inexperience when the schedule can afford it.
+- Match people to the kind of work, not only the skill.
+- Override the software's assignment when it is blind to who someone is, and record why.
+
+# LO 8-8 · Multiproject scheduling
+
+::: {.aside}
+Following Larson & Gray, Ch. 8, Section 8.9
+:::
+
+## Three problems, magnified
+
+| Problem | What it looks like |
+|---|---|
+| Schedule slippage | One project's delay ripples into the projects waiting for its people |
+| Inefficient utilisation | The sum of demand curves has higher peaks and deeper valleys than any one project |
+| Bottlenecks | One scarce resource extends every project that needs it |
+
+## First come, first served
+
+Projects under way keep their resources; new projects are scheduled against what is left.
+
+. . .
+
+Reliable dates, which matters under penalty contracts.
+
+. . .
+
+But it ignores priority and leaves resources idle. The Week 2 priority system is the better basis.
+
+# LO 8-9 · Why the budget must be time-phased
+
+::: {.aside}
+Following Larson & Gray, Ch. 8, Section 8.10
+:::
+
+## The chapter's ten-week project
+
+Budget $400,000 a week for ten weeks.
+
+End of week 5: planned $2,000,000, actual $2,400,000.
+
+. . .
+
+Over budget by $400,000? Or ahead of schedule, with week 6's work already bought?
+
+. . .
+
+Make the actual $1,700,000. Under budget? Or behind schedule? Or both? The numbers cannot say [1].
+
+## The conference in miniature
+
+The early-start baseline expects $48,000 spent by the end of week 2.
+
+. . .
+
+The invoices total $52,000.
+
+. . .
+
+A bigger venue deposit, or the venue contracted a week early? A single total cannot tell. A baseline laid out by date can. Week 13 finishes the comparison.
+
+# LO 8-10 · Building the baseline
+
+::: {.aside}
+Following Larson & Gray, Ch. 8, Section 8.10, Figures 8.12 to 8.16
+:::
+
+## Two inputs already built
+
+The WBS with its cost accounts: each work package at the meeting of a deliverable and the unit responsible.
+
+. . .
+
+The resource schedule: when each package actually runs.
+
+. . .
+
+Each package carries what, how long, what it costs over time, what it needs, who is responsible, how progress is measured.
+
+## Spread the cost over the schedule
+
+The chapter's three-week test package: $120,000 of labour phased $40,000, $30,000, $50,000 [1].
+
+. . .
+
+Placed on the schedule, those amounts land in the three weeks the schedule gives it.
+
+. . .
+
+Most packages become one activity, so the phasing is one for one.
+
+## Building the baseline, step by step
+
+1. Take the resource-levelled schedule, not the network's.
+2. For each activity, cost per day = direct cost ÷ duration.
+3. For each week, count each activity's workdays inside that week and multiply.
+4. Add across activities for the week's planned value.
+5. Accumulate week by week. That curve is the baseline.
+
+## The conference's cost per day
+
+| A | B | C | D | E | F | G | H | I |
+|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| $1,000 | $6,000 | $1,000 | $2,000 | $1,500 | $500 | $1,000 | $1,000 | $1,250 |
+
+Direct cost divided by duration. Place each activity at its start and add up by week.
+
+## One week, worked: week 2 on the early-start plan
+
+| Activity | Workdays in week 2 | Cost per day | Planned value |
+|---|:-:|--:|--:|
+| B | 2 | $6,000 | $12,000 |
+| C | 3 | 1,000 | 3,000 |
+| D | 3 | 2,000 | 6,000 |
+| E | 2 | 1,500 | 3,000 |
+| F | 2 | 500 | 1,000 |
+| **Week 2** | | | **$25,000** |
+
+Week 2 is days 6 to 10. B finishes on day 7, D starts on day 8, E and F on day 9.
+
+## The early-start baseline
+
+| Week | In progress | Spend | Cumulative |
+|:-:|---|--:|--:|
+| 1 | A, then B and C | $23,000 | $23,000 |
+| 2 | B, C, then D, E, F | 25,000 | 48,000 |
+| 3 | D, E, F, then E | 11,000 | 59,000 |
+| 4 | E, then G and H | 5,500 | 64,500 |
+| 5 | H, then I | 5,500 | 70,000 |
+
+The venue contract puts 80% of the money in the first two weeks.
+
+## The same $70,000, different weeks
+
+<figure>
+<img src="../images/week09/budget-baseline.svg" style="max-height:500px;width:auto;display:block;margin:0 auto" alt="Weekly spend and cumulative baseline for early-start and late-start schedules, both reaching 70,000 dollars in week 5.">
+</figure>
+
+## Five schedules, five baselines
+
+| Schedule | Finish | Spent by end of week 2 | Weeks to $70,000 |
+|---|--:|--:|--:|
+| Early start | 25 | $48,000 | 5 |
+| Late start | 25 | 29,000 | 5 |
+| Three coordinators | 27 | 47,000 | 6 |
+| Two coordinators, heuristic | 39 | 20,000 | 8 |
+| Two coordinators, optimum | 35 | 41,000 | 7 |
+
+## Which baseline is right?
+
+The one that matches the schedule the team will actually run.
+
+. . .
+
+An early-start baseline on a three-coordinator project reports every week as underspent and on time, until F's delay arrives in week 4.
+
+. . .
+
+The resource schedule is the time baseline. The budget phased to it is the cost baseline. Neither works alone.
+
+## One sentence for the week
+
+A network tells you what could run together. A resource schedule tells you what will. A time-phased budget tells you what that costs, week by week.
+
+# Smartsheet example
+
+::: {.aside}
+Optional practice using the conference workbook in the Week 9 notes
+:::
+
+## What the sheet already holds
+
+- Nine rows: activity, ID, duration, predecessors as row numbers, cost
+- Start Mon 2 Nov 2026, Monday to Friday, no holidays
+- Kim, Lee and Ortiz assigned as the early-start plan needs them, 100% each
+- Column formulas for cost per day and weekly planned value
+- Sheet Summary: project finish, total cost, weekly and cumulative totals
+
+. . .
+
+Nothing in it knows yet that only three people exist.
+
+To rebuild it: import the conference workbook linked from the Week 9 notes; its one worksheet is the whole sheet.
+
+## Step 1 · Dependencies on
+
+Project Settings → Dependency Settings: enable, map Predecessors, Duration, Start Date, End Date.
+
+. . .
+
+Watch: every date fills in from row 1's start. Gantt view, Critical Path on.
+
+. . .
+
+Read: finish **Fri 4 Dec**, workday 25. Critical path A, C, E, G, H, I. Summary: total cost $70,000, cumulative to week 2 $48,000.
+
+## Step 2 · Who is double-booked
+
+Gantt view. Filter: Assigned To has Kim. Then Lee. Then Ortiz.
+
+. . .
+
+Read: Kim's D and F overlap **Thu 12 to Mon 16 Nov**. Lee's E and F overlap **Thu 12 to Wed 18 Nov**. Ortiz is never doubled.
+
+. . .
+
+The critical-path review passed this plan. The people did not.
+
+## Step 3 · One resource link
+
+Row 6 (F): Predecessors `3` becomes `3, 5`. F now waits for E.
+
+. . .
+
+Kim is on F and G together. Row 6 Assigned To: Lee, Ortiz.
+
+. . .
+
+Read: finish **Tue 8 Dec**, workday 27. F is now red in the Gantt. Cumulative to week 2: $47,000.
+
+## Step 4 · Two people
+
+Remove Ortiz from every row. Row 6 back to `3`. The filters show Kim and Lee doubled for most of November.
+
+. . .
+
+The rule's five links: row 2 `1, 3`; row 5 `3, 2`; row 4 `2, 5`; row 6 `3, 4`; row 7 `4, 5, 6`. Finish **Thu 24 Dec**.
+
+. . .
+
+Undo. The optimum's three links: row 3 `1, 2`; row 6 `3, 5`; row 7 `4, 5, 6`. Finish **Fri 18 Dec**.
+
+## Step 5 · The budget moves with the schedule
+
+Sheet Summary, cumulative to week 2:
+
+| Schedule | Cumulative to week 2 | Finish |
+|---|--:|---|
+| Early start | $48,000 | Fri 4 Dec |
+| Three coordinators | 47,000 | Tue 8 Dec |
+| Two, the rule | 20,000 | Thu 24 Dec |
+| Two, the optimum | 41,000 | Fri 18 Dec |
+
+Total cost reads $70,000 every time. Only the timing changes.
+
+## Step 6 · Two holidays
+
+Project Settings → Dependency Settings → Holidays: Thu 26 and Fri 27 Nov.
+
+. . .
+
+Every date after them slides two days. Workday counts and allocations do not change.
+
+. . .
+
+Three coordinators: Tue 8 Dec becomes Thu 10 Dec. Two, optimum: Fri 18 Dec becomes Tue 22 Dec.
+
+## What the software did, and did not do
+
+It computed every date, drew the Gantt, showed who was doubled, and re-phased the budget instantly.
+
+. . .
+
+It did not decide which activity waits. Every resource link was a human decision, typed into Predecessors.
+
+. . .
+
+Six months on, a resource link looks exactly like a logic link. Write "resource" in the row comment when you add one.
+## Individual practice
+
+[Studio 9](../labs/lab-09.qmd) includes the TA video and a separate case. Work through that case on your own before comparing your answer with AI.
+
+## Sources
+
+1. Larson, E. W., & Gray, C. F. *Project Management: The Managerial Process*, 2024 Release. McGraw Hill. Chapter 8.
+2. Kolisch, R., & Hartmann, S. (2006). Experimental investigation of heuristics for resource-constrained project scheduling: An update. *European Journal of Operational Research*, 174(1), 23–37.
+3. Talbot, F. B., & Patterson, J. H. (1978). An efficient integer programming algorithm with network cuts for solving resource-constrained scheduling problems. *Management Science*, 24(11), 1163–1174.
+
+::: {.aside}
+The conference's coordinator demands, costs, schedules and the optimum are original to these course materials.
+:::

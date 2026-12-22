@@ -1,0 +1,29 @@
+---
+title: "Studio 9 · Schedule limited resources"
+subtitle: "Individual exercise · Asynchronous online"
+week: 9
+---
+
+## Watch the TA worked example
+
+Review the [Week 9 lecture and notes](../weeks/week-09.qmd) and watch the TA demonstrate the method. The example is for practice. Submit your own work on the separate simulated case below.
+
+<!-- STUDIO -->
+
+## Your case
+
+A (prepare signs) and B (prepare notices) each take two days. Both can start on day zero and can run in parallel without resource limits. C (run the launch check) takes one day and requires both A and B to finish first.
+
+The library has just one staff member available. Each activity uses that person full-time, and work cannot be split.
+
+## Build your answer without AI
+
+1. Draw the unconstrained schedule and identify its finish.
+2. Create two valid resource-leveled schedules, one starting with A and one with B. Compare their finish dates with each other and with the unconstrained finish.
+3. The sponsor values early notices. Recommend a schedule and explain the trade-off and one assumption.
+
+## Submit one PDF
+
+Include the unconstrained schedule, both leveled schedules, your comparison, recommendation and AI reconciliation.
+
+{{< include _submission.qmd >}}

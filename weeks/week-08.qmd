@@ -1,0 +1,17 @@
+---
+title: "Week 8 · Integration and review"
+week: 8
+reading: "Weeks 1–7"
+release: null
+lecture-video: {url: "", transcript: ""}
+---
+
+<!-- WEEK -->
+
+## The chain, argued backwards
+
+Work back from the risk register through scheduling, estimation, scope, organizational structure and project selection. At each step, explain what information the next decision depends on.
+
+Use the [review slides](../slides/week-08.qmd) for practice questions and a combined critical path and PERT problem. Pause before each solution and try it yourself.
+
+There is no studio this week. See the [syllabus](../syllabus.qmd#evaluation-and-participation) for assessment information.

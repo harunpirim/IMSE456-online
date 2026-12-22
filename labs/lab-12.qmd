@@ -1,0 +1,36 @@
+---
+title: "Studio 12 · Plan and adapt a sprint"
+subtitle: "Individual exercise · Asynchronous online"
+week: 12
+---
+
+## Watch the TA worked example
+
+Review the [Week 12 lecture and notes](../weeks/week-12.qmd) and watch the TA demonstrate the method. The example is for practice. Submit your own work on the separate simulated case below.
+
+<!-- STUDIO -->
+
+## Your case
+
+A simulated sprint has capacity for 8 points. Pickup notices have the highest value.
+
+| Backlog item | Points |
+|:--|--:|
+| Pickup notices | 4 |
+| Staff training | 3 |
+| Branch signs | 2 |
+| Usage analytics | 3 |
+
+After day 3, notices are complete and 4 points of capacity remain. A mandatory privacy check worth 3 points arrives.
+
+## Build your answer without AI
+
+1. Prioritize the original backlog. Select a sprint of at most 8 points that includes notices and explain the choice.
+2. Revise the remaining plan to accommodate the privacy check. Identify which items you defer and why.
+3. Describe one adaptation you would make in the next sprint. Analyze the simulation individually.
+
+## Submit one PDF
+
+Include the original and revised backlogs, sprint selections, rationale, next adaptation and AI reconciliation.
+
+{{< include _submission.qmd >}}

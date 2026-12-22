@@ -1,0 +1,302 @@
+---
+title: "Week 15 · Project Closure · International Projects"
+week: 15
+reading: "Larson Ch. 14 + 16"
+release: null
+lecture-video: {url: "", transcript: ""}
+studio-video: {url: "", transcript: ""}
+---
+
+<!-- WEEK -->
+
+::: {.callout-note appearance="simple"}
+**Source.** This week's notes follow Larson & Gray, *Project Management: The Managerial Process*, 2024 Release, McGraw Hill, **Chapters 14 and 16** [1]. The exposition is reworded. The chapters supply the closure deliverables, the four types of closure, the wrap-up activities, the audit guidelines and process, retrospectives, the maturity model with the Software Engineering Institute's timings, and the team and individual reviews. They also supply the environmental factors, the site-selection matrices, the discussion of parochialism and relationship building, the culture shock cycle and the selection and training of people for overseas work. The three retrospective questions, the maturity-level descriptions and the site-selection scores are reproduced from the chapters and credited where they appear. Figures 1, 5, 6, 7 and 8 are redrawn from the chapters' Figures 14.1, 14.2, 16.1, 16.2 and 16.6, with the totals in Figure 7 added. Figures 2, 3 and 4 are original. The excerpt these notes were written from leaves out Chapter 16's treatment of each environmental factor, its cultural-dimension frameworks and its coping strategies for culture shock. Those passages are marked and cite Hofstede [5] and Oberg [6] directly. The games, the case and the practice problems are original to these course materials.
+:::
+
+## Learning objectives
+
+| | |
+|:--|:--|
+| **LO 14-1** | Identify different types of project closure. |
+| **LO 14-2** | Understand the challenges of closing out a project. |
+| **LO 14-3** | Explain the importance of a project audit. |
+| **LO 14-4** | Know how to use project retrospectives to obtain lessons learned. |
+| **LO 14-5** | Assess level of project management maturity. |
+| **LO 14-6** | Provide useful advice for conducting team performance reviews. |
+| **LO 14-7** | Provide useful advice for conducting performance reviews of project members. |
+| **LO 16-1** | Describe environmental factors that affect project management in different countries. |
+| **LO 16-2** | Identify factors that typically are considered in selecting a foreign location for a project. |
+| **LO 16-3** | Understand cross-cultural issues that impact working on international projects. |
+| **LO 16-4** | Describe culture shock and strategies for coping with it. |
+| **LO 16-5** | Understand how organizations select and prepare people to work on international projects. |
+
+: {tbl-colwidths="[15,85]"}
+
+## Concepts introduced
+
+::: {.chips}
+<span class="chip">normal · premature · perpetual · failed closure</span><span class="chip">wrap-up checklist</span><span class="chip">delivery acceptance</span><span class="chip">BOOT</span><span class="chip">in-process audit</span><span class="chip">post-project audit</span><span class="chip">retrospective</span><span class="chip">lesson owner</span><span class="chip">lessons-learned repository</span><span class="chip">maturity model</span><span class="chip">team evaluation survey</span><span class="chip">360-degree feedback</span><span class="chip">environmental factors</span><span class="chip">site-selection matrix</span><span class="chip">dominated alternative</span><span class="chip">parochialism</span><span class="chip">ethnocentrism</span><span class="chip">relationship before business</span><span class="chip">culture shock cycle</span><span class="chip">cross-cultural training</span>
+:::
+
+> Those who cannot remember the past are condemned to repeat it.
+>
+> — George Santayana, quoted at the opening of Larson & Gray, Ch. 14 [1]
+
+Two chapters, one theme: **what you don't know about the place you're working in will hurt you.** Chapter 14 is about your own past. Organizations finish projects and then forget what they learned, so they make the same mistakes on the next one. Chapter 16 is about someone else's present. Practices that work at home walk into a foreign site, a sacred one in one of this week's stories, and stop working. Both chapters end with the same advice: find out before you start.
+
+The library case in the individual exercise asks when a project can close with a defect still open.
+
+---
+
+# Part 1 · Project closure
+
+# LO 14-1 · Four ways a project ends
+
+*Following Larson & Gray, Ch. 14 [1].*
+
+Every project ends, but not always the way the scope statement planned. The chapter names four endings [1]:
+
+![Four types of project closure. Original figure; the four types are the chapter's [1].](../images/week15/closure-endings.svg){#fig-endings width=100%}
+
+- **Normal.** The work is done and absorbed: a design handed to production, a system folded into daily operations. Scope, cost and schedule probably moved along the way, but the project finished.
+- **Premature.** Finished early by cutting parts out. The chapter's marketing manager wants production models before testing: *"Give it to me now, the way it is! I know we can sell a bazillion of these!"* The early-market benefit is often an illusion, and the risk is real. Senior management and the stakeholders should weigh it before anyone gives in [1].
+- **Perpetual.** It never ends: one more add-on, then another. The chapter's example is the Strategic Defense Initiative ("Star Wars"), launched in 1984 and still wrestling with its technical problems three decades later [1]. A perpetual project is usually a scope that was never closed. The cure is a review that ends it, or that spins the add-ons off as a new project.
+- **Failed.** The machine doesn't work, the customer rejects the work, or the costs swamp the benefits. Failure is obvious afterwards. The hard part is recognizing the danger signals early enough to pull the plug before more money goes in [1].
+
+**Game 1 · Name that ending.** Call it before the slide does:
+
+1. A mobile banking app ships in March without its fraud-detection module "so we hit the launch event".
+2. A campus portal redesign is in its fourth year; every semester adds "just one more" feature request.
+3. A pilot plant runs flawlessly but costs \$3 to make a product that sells for \$2.
+4. The conference rehearsal on Thu 3 Dec runs, the sponsor signs off, and the team moves on.
+
+---
+
+# LO 14-2 · The party's over: wrap-up
+
+*Following Larson & Gray, Ch. 14 [1].*
+
+![Closure produces three deliverables. Redrawn from Larson & Gray, Ch. 14, Figure 14.1 [1].](../images/week15/closure-deliverables.svg){#fig-deliverables width=100%}
+
+The chapter's image is exact: *the party is over; now who wants to help clean up?* [1]. The interesting work is done. What remains is tedious and essential, and the people best placed to do it, action-oriented project people, are already thinking about the next thing.
+
+![Team energy peaks at delivery, just as the closure work begins. Original illustration of the chapter's point [1].](../images/week15/closure-party.svg){#fig-party width=100%}
+
+Closure has six main activities [1]:
+
+1. Get the customer's **acceptance** of the delivery.
+2. **Shut down resources** and release them to new uses.
+3. **Reassign** the team.
+4. **Close the accounts** and make sure every bill is paid.
+5. **Deliver** the project to the customer.
+6. Write the **final report**.
+
+Some organizations run closeout checklists of more than 100 items, grouped by team, vendors, customer, and equipment and facilities [1]. A sample: has staff been told their next assignment? Have vendor performance reviews been done? Has the customer signed off? Have users been asked whether they are satisfied, not only with the deliverable but with the training, support and maintenance? Have the rental agreements been closed?
+
+Four practical points from the chapter:
+
+- **Acceptance terms belong at the start, not the end.** If the users struggle with the new software, does the customer withhold the final payment? Who trains them? Settle it in the contract, and acceptance becomes a formality [1]. In a **build, own, operate, transfer (BOOT)** arrangement, the contractor runs the deliverable for a period, working out the bugs, before handing it over [1].
+- **Tell people early that the project will end.** A closure plan announced early lets the team accept the ending and plan their next move. The ideal is for everyone's next assignment to be ready when completion is announced [1].
+- **The paperwork outlives the project.** Invoices arrive after the official end, and contract records matter if there is ever a dispute or an audit. Record-keeping skipped under deadline pressure becomes the headache at the end [1].
+- **Celebrate.** Thank everyone who contributed, the team and each person individually, even when the project fell short [1].
+
+Some firms bring in specialists just to close projects out. Inside the firm they are called **"terminators"** [1].
+
+---
+
+# LO 14-3 · The project audit
+
+*Following Larson & Gray, Ch. 14 [1].*
+
+A status report (Week 11) asks *how are we doing against plan?* An **audit** asks bigger questions. Why was this project chosen? Does it still fit the organization's priorities? Does the culture support this kind of project? Is the team working, and is it staffed right? What should we learn [1]?
+
+- **In-process audits** happen during the project, while there is still time to correct course, and can recommend a change of scope or even shutting the project down.
+- **Post-project audits** go deeper and look forward: did the strategic benefits claimed at selection actually arrive, and how should the next project be run [1]?
+
+Audits cost time and morale. The chapter's rule of thumb is a one-week limit for all but very large projects, and a day or two for small ones [1]. Its six guidelines for running one are all about keeping it from feeling like a trial:
+
+1. Keep to project issues, not who did what.
+2. Be sensitive to emotions, and reduce the threat to the people being evaluated.
+3. Mark data as verified, or as subjective, judgmental or hearsay.
+4. Senior management announces its support and guarantees access to information, people and usually the customer.
+5. **The objective is not to prosecute.** It is to learn from mistakes and from successes. Friendliness, empathy and objectivity get cooperation.
+6. Finish as quickly as is reasonable [1].
+
+The process runs in three steps [1]:
+
+- **Initiation and staffing.** The audit should be independent, and outside auditors are sometimes used for that reason.
+- **Data collection and analysis.** From the organization's view: Was the culture right? Was senior support adequate? Did the project achieve its purpose? Were risks identified and contingencies realistic? Were the right people assigned? Was the hand-off successful, and is the customer satisfied?
+- **Reporting.** The report has four parts. A **classification** (type, size, staff, technology level, strategic or support) lets future readers find relevant audits. The **analysis** compares scope, quality, cost and schedule against objectives, with the reasons for variances, the risks met and whether the business need was met. **Recommendations** are corrective actions. **Lessons learned** are the part future teams actually say helped them [1].
+
+---
+
+# LO 14-4 · Retrospectives: getting lessons out of people
+
+*Following Larson & Gray, Ch. 14 [1].*
+
+Proponents of the **retrospective** argue that audits focus so hard on judging success that people stop telling the truth, so lessons need a session of their own [1]. Stripped down, a retrospective is a small group asking what it learned from working together. It covers the technical lessons ("next time skip steps 2 and 3") and the working-together lessons ("tech leads need to talk daily") [1].
+
+The minimum version is three questions, answered anonymously [1]:
+
+![A retrospective in three questions. Original figure; the questions are reproduced from Larson & Gray, Ch. 14 [1]. The sticky notes come from the conference.](../images/week15/retrospective.svg){#fig-retro width=100%}
+
+1. What did we do well as a team?
+2. What didn't we do well as a team?
+3. If you had to do it all over again, what should you/we have done differently?
+
+The project manager feeds the answers back and leads a discussion of problems, opportunities and their causes. All of this depends on trust. Where trust is low, bring in an outside facilitator, and use one the first time you run a retrospective even when trust is high [1]. The chapter's facilitated example found that the team felt buried in emails that HR and Production "cc'd to everyone" to feel safe, and some members had simply started deleting them all. Two lessons came out of it: design the communication plan around who needs what, and check two months in whether it is working [1].
+
+What makes a lesson stick:
+
+- **Every lesson gets an owner**: a team member who cares about it, answers questions about it, and carries it to wider audiences [1].
+- **Lessons go into a searchable repository.** A lesson filed where nobody can find it was never learned [1].
+
+**Game 2 · A personal retrospective.** What helped you learn? What got in the way? Choose one change to your study routine and explain how you would test it.
+
+---
+
+# LO 14-5 · How mature is your organization at projects?
+
+*Following Larson & Gray, Ch. 14 [1].*
+
+Single lessons improve single projects. A **maturity model** asks how far the whole organization has come. The idea started with the U.S. government and Carnegie Mellon's Software Engineering Institute, which wanted to predict which software contractors would deliver. That work became the Capability Maturity Model Integration (CMMI), and PMI's version is OPM3 [1].
+
+![The project management maturity model, with the SEI's median time to climb each step. Redrawn from Larson & Gray, Ch. 14, Figure 14.2 [1].](../images/week15/maturity.svg){#fig-maturity width=100%}
+
+| Level | You know you're here when… |
+|:--|:--|
+| 1 · Ad hoc | Projects happen because someone decided, or a senior manager ordered it; every project manager does it differently; no training; projects fight the organization's own procedures |
+| 2 · Formal application | Standard tools such as scope statements, WBS and activity lists; quality inspected, not built in; project and line managers renegotiating roles; cost control starts to matter; no priority system yet |
+| 3 · Institutionalization | Organization-wide templates, status reporting and checklists; formal selection criteria; risk assessment from the WBS; earned value; change control on every project; audits, but only when a project fails |
+| 4 · Managed system | Portfolio management and a priority system; a PMO; benchmarking; audits on all significant projects and lessons actually used |
+| 5 · Optimized | Continuous improvement driven by a culture that values it more than by procedures; flexible tailoring to each project |
+
+: The five levels, summarised from Larson & Gray, Ch. 14 [1]. {tbl-colwidths="[22,78]"}
+
+Climbing takes years. The SEI's median times are 22, 19, 25 and 13 months between levels, so 79 months, about six and a half years, from 1 to 5 [1]. Two reasons: organizational inertia ("how do we find time to change when we're busy keeping our heads above water?"), and the fact that **no level can be skipped**. Like teenagers who can't skip adolescence by reading their parents' diaries, each level's problems have to be lived through [1]. Notice where audits sit: at level 3, audits happen only after a failure [1]. That can look like ad hoc behaviour, but it is a step up: at levels 1 and 2 there is no standard process to audit against, so a failure produces blame, not an audit. Level 3's templates, status reports and change control make an audit possible, and only level 4 makes it routine, with every significant project audited and its lessons used on the next [1]. The case below is a level-3 organization.
+
+---
+
+# LO 14-6 and 14-7 · Reviewing the team and the people
+
+*Following Larson & Gray, Ch. 14 [1].*
+
+Evaluation only works if the standards were set before the project started [1]. **Team evaluation** usually measures time, cost and specification, increasingly customer satisfaction too, and less often how well the team worked together. That last one matters because projects are socio-technical [1]. Consider three teams: one that delivered a technical success while its members swore never to work together again; one that delivered, but half its people burned out and left; and one that "failed" but deserves applause for how far it got against the obstacles. A time-cost-scope scorecard can't tell those three apart. A team survey can, with items such as "differences of opinion were encouraged", followed by a facilitated discussion of the results, like the team-building sessions in Week 13 [1].
+
+**Individual reviews** depend on structure, a direct link to Week 3. In a functional organization the area manager appraises and may ask the project manager's view. In a balanced matrix the two appraise jointly. In a project matrix or projectized organization the project manager does it [1]. **360-degree feedback** collects views from everyone a person's work touches: managers, peers, subordinates and even customers [1].
+
+::: {.case}
+### The lessons-learned document nobody read
+
+After last year's conference, the coordinator's predecessor wrote a careful 14-page lessons-learned report and saved it as `Conference_2025_LL_final_v3.pdf` in a shared drive folder called *Archive*. Page 9 says: "Book AV through a fixed-price contract with acceptance tied to a full-load stream test. The 2025 stream failed at 180 viewers." Page 11 says: "Confirm the caterer's headcount deadline in writing; we paid for 60 uneaten lunches." Nobody on this year's team opened the file. This year the stream failed at the rehearsal (Week 14's case), and the caterer has just invoiced for 400 lunches against 342 attendees.
+
+The sponsor asks for "a proper lessons-learned process, so this never happens again", and suggests a longer report template.
+
+::: {.qn}
+Why did a good report change nothing? Use the chapter's audit guidelines, its retrospective practices and the maturity model to diagnose the organization. Is a longer template the fix? Design a process that would have put page 9 in front of this year's AV buyer before the contract was signed: who owns each lesson, where it lives, and at which moment in the next project someone is made to read it. Then write the three most important lessons from this year's conference, each with an owner and a trigger.
+:::
+:::
+
+---
+
+# Part 2 · International projects
+
+> The principal benefit of living abroad is that it enables us to get glimpses of ourselves as others see us, and to realize that others' views are more accurate than ours.
+>
+> — Russell Ackoff, quoted at the opening of Larson & Gray, Ch. 16 [1]
+
+# LO 16-1 · What changes at the border
+
+*Following Larson & Gray, Ch. 16 [1]; the chapter's detail on each factor is not in the excerpt, so the one-line glosses are ours.*
+
+The core danger, says the chapter, is assuming that what works at home will work abroad, and imposing home-country practices on host-country nationals without asking whether they fit [1]. Six features of the host environment change how a project runs:
+
+![Six environmental factors. Redrawn from Larson & Gray, Ch. 16, Figure 16.1 [1]; the short descriptions are ours.](../images/week15/environment.svg){#fig-environment width=100%}
+
+Read the six as Week 7's risk register with a passport. Each is a family of risks: a permit regime that changes after an election, a currency that moves 15 percent during the contract, a monsoon season sitting on your critical path, power that fails twice a week. You identify, assess and respond to them exactly as you would any other risk.
+
+# LO 16-2 · Choosing the site
+
+*Following Larson & Gray, Ch. 16 [1].*
+
+Where to locate an international project is a risk decision: how much risk senior management will accept for how much reward [1]. The chapter scores three candidate sites for a laser-printer factory on six factors, from 5 (excellent) to 1 (poor), and breaks infrastructure down into five sub-factors [1]:
+
+![The site-selection matrix. Values from Larson & Gray, Ch. 16, Figure 16.2 [1]; heat shading and totals added.](../images/week15/site-matrix.svg){#fig-sites width=100%}
+
+| Infrastructure | Transportation | Educated workforce | Utilities | Telecom | Vendor suppliers | Average |
+|:--|:-:|:-:|:-:|:-:|:-:|:-:|
+| Singapore | 5 | 4 | 5 | 5 | 4 | 4.6 |
+| India | 3 | 4 | 4 | 4 | 2 | 3.4 |
+| Ireland | 5 | 4 | 5 | 5 | 5 | 4.8 |
+
+: The infrastructure breakdown. Values from Larson & Gray, Ch. 16, Figure 16.3 [1]; averages added. {tbl-colwidths="[16,14,14,12,12,16,16]"}
+
+The chapter says Singapore and Ireland are very close, and that Ireland's access to the European market tipped the decision [1]. Look again. **Ireland scores at least as high as Singapore and India on every single factor.** In decision analysis, Singapore and India are **dominated** alternatives: no set of weights can make either beat Ireland, so the tie-breaker never mattered. Notice too that Singapore's infrastructure breakdown averages 4.6 but appears in the main matrix as 4. Matrices like this hide judgment calls in their rounding.
+
+**Game 3 · Make Singapore win.** This is the weighted scoring model from Week 2. Give the six factors any weights you like and try to make Singapore's weighted total beat Ireland's. Then change *one* score in the matrix, the smallest change that makes the weights matter at all. What does the exercise tell you about when a scoring matrix is doing real work?
+
+# LO 16-3 · Culture: what travels badly
+
+*Following Larson & Gray, Ch. 16 [1].*
+
+Week 3 defined culture for an organization as shared norms, beliefs, values and customs. The same idea applies to regions, nations and ethnic or religious groups. National culture is a useful anchor, with plenty of variation inside any country [1].
+
+The chapter is blunt about Americans abroad (it uses *American* to mean the United States) [1]:
+
+- **Parochialism**: seeing the world only through your own perspective, helped along by a huge home market, geographic isolation and English as the business lingua franca. The 1960s phrase was *the ugly American*.
+- **Ethnocentrism**: believing your own way is superior, and stereotyping others as lazy, corrupt or inefficient.
+- **Technology over people.** As one Indonesian engineer put it, "Americans are great at solving technical problems, but they tend to ignore the people factor" [1].
+
+The chapter's cautionary tale is a site selection that was technically perfect: reliable power, transport, river access for the fishing boats, markets, housing. A North American construction manager chose the optimum site for a fish-processing plant in West Africa. Just before going out to bid, he learned from local contractors that the ground was sacred, the place where the local gods lived. No local worker would ever work there. He was lucky to find out before construction started; many such errors surface only after the project is complete [1]. Put him next to Game 3: his matrix had no row for "culture compatibility".
+
+The most practical lesson is about sequence. In much of the world, **relationship comes before business**. Trust is built through personal interaction, not credentials, and in some places it may take five to eight meetings before managers will discuss business details. Americans tend to start work and let the friendship develop along the way; most other cultures do the opposite [1]. Week 13's influence currencies apply, at a different exchange rate.
+
+*Not in the excerpt:* the chapter's comparison of national cultures uses frameworks such as Hofstede's dimensions [5]: power distance, individualism, uncertainty avoidance and others. Read that section in your copy of the text.
+
+# LO 16-4 · Culture shock
+
+*Following Larson & Gray, Ch. 16 [1]; the cycle goes back to Oberg [6].*
+
+An engineer building a waste-treatment plant in Chiang Mai describes it in the chapter. The first weeks were thrilling: the customs, the night market. Then came trouble sleeping, irritability, frustration that nothing got done, and late nights with Thai whiskey and CNN [1]. **Culture shock** is the normal psychological disorientation of moving into a different culture, and it runs in a cycle [1]:
+
+![The culture shock cycle. Redrawn from Larson & Gray, Ch. 16, Figure 16.6 [1].](../images/week15/culture-shock.svg){#fig-shock width=100%}
+
+1. **Honeymoon.** Everything new is exciting; not understanding is amusing, for a while.
+2. **Irritability and hostility.** The differences turn out bigger than you thought, you can't get things done your way, and your confidence drops.
+3. **Gradual adjustment.** You find out how things *do* get done here and regain confidence.
+4. **Adaptation.** You function and communicate in the new culture [1].
+
+The useful insight is that the dip is predictable, so you can plan for it like any other risk: don't schedule your hardest negotiation for month three. *Not in the excerpt:* the chapter's strategies for coping. Read them in your copy.
+
+# LO 16-5 · Choosing and preparing people
+
+*Following Larson & Gray, Ch. 16 [1].*
+
+A failed overseas assignment costs more than the person's salary: the project slips and the firm's reputation in the region suffers [1]. Firms screen for cross-cultural experience, travel, physical and emotional health, language and heritage, sometimes with psychologists interviewing the candidate's family as well. Yet the top reason people are chosen is still that they are the best technical people available (Mendenhall et al., cited in [1]), so **training has to fill the cultural gap**. At a minimum, cover religion, dress codes, the education system, national and religious holidays, daily eating patterns, family life, business protocols, social etiquette and equal opportunity [1].
+
+---
+
+## Practice problems
+
+These are written for this course; the chapters' own review questions and exercises are in your copy of the text.
+
+1. Classify each ending as normal, premature, perpetual or failed, and say what review should have happened: (a) a data warehouse in its sixth year of "phase 2"; (b) a vaccine trial stopped at interim analysis because the treatment group did worse; (c) a store opening moved up three weeks by skipping staff training.
+2. An organization uses WBS and scope statements on every project, has no project priority system, inspects quality at the end, and is arguing about whether line managers or project managers control staff. Which maturity level is it at? Name two changes that would move it up one level. At the SEI's median pace, how long until it reaches level 5?
+3. Three sites are scored on four factors (cost, logistics, talent, stability): A = 5, 2, 4, 3; B = 3, 4, 4, 4; C = 2, 3, 3, 3. Is any site dominated? With weights 0.4, 0.2, 0.2, 0.2, which site wins? Find a set of weights under which the other non-dominated site wins.
+4. An audit report on a late project opens: "The delay was caused by Jordan's failure to order long-lead items." Which of the chapter's audit guidelines does that sentence break? Rewrite it so it serves the audit's purpose.
+5. Four months into an assignment in Seoul, a project engineer complains that nothing gets decided in meetings and the local partners "waste time" on dinners. Which stage of culture shock is this, and which cultural point from LO 16-3 is the engineer missing?
+
+---
+
+
+
+## Sources
+
+1. Larson, E. W., & Gray, C. F. *Project Management: The Managerial Process*, 2024 Release. McGraw Hill. Chapters 14 and 16.
+2. Software Engineering Institute. *Capability Maturity Model Integration (CMMI)*. Carnegie Mellon University.
+3. Project Management Institute. (2017). *A Guide to the Project Management Body of Knowledge (PMBOK Guide)* (6th ed.). Section 4.7, Close Project or Phase.
+4. Project Management Institute. *Organizational Project Management Maturity Model (OPM3)*.
+5. Hofstede, G. (2001). *Culture's Consequences* (2nd ed.). Sage.
+6. Oberg, K. (1960). Cultural shock: Adjustment to new cultural environments. *Practical Anthropology*, 7, 177–182.
+
+The conference's retrospective, the games, the case and the practice problems are original to these course materials.

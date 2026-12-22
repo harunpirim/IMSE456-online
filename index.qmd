@@ -1,0 +1,32 @@
+---
+title: "IMSE 456/656 — Program and Project Management"
+subtitle: "Asynchronous online section · North Dakota State University"
+toc: false
+---
+
+How do you decide which project to fund, what it will cost and whether it can finish on time? Work through these questions with project cases, from the first proposal to closeout.
+
+## Start here
+
+Read the [syllabus](syllabus.qmd), then open the [weekly schedule](schedule.qmd) or [begin Week 1](weeks/week-01.qmd). All work is individual. There are no scheduled class meetings or group deliverables.
+
+## How to work through a week
+
+1. **Learn the concept.** Watch the lecture video and use the notes and slides to follow the examples.
+2. **Watch the TA.** In weeks with a [studio](studios.qmd), the second video walks through a worked example. Pause and try each step yourself.
+3. **Apply it independently.** Use the separate exercise on the studio page. Draft your answer without AI, then [compare and verify it](ai.qmd). Submit one PDF to Blackboard by the posted deadline.
+
+The schedule shows the proposed sequence. Dates, grading details and recording links are pending.
+
+## What you will be able to do
+
+1. Decide **which delivery approach fits a given project** and defend the choice against a specific alternative.
+2. Build and interpret the **core quantitative artifacts**: WBS, CPM network, PERT distribution, crash analysis, EVM report.
+3. Run the **adaptive artifacts**: product backlog, sprint mechanics, cumulative flow, Little's Law.
+4. **Read the evidence critically** — distinguish a base rate from a vendor statistic, and name what a project-success number is actually measuring.
+5. Diagnose a failing project and propose interventions ranked by expected effect, not by convention.
+6. **Use AI to produce project artifacts**, check them, and describe clearly where it helped and where it was wrong.
+
+## Textbook
+
+Larson & Gray, *Project Management: The Managerial Process*, 2024 Release, McGraw Hill, is optional. The schedule lists the corresponding chapters.

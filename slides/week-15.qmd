@@ -1,0 +1,535 @@
+---
+title: "Week 15 · Project Closure · International Projects"
+subtitle: "IMSE 456/656 · Larson Ch. 14 + 16"
+author: Harun Pirim
+week: 15
+---
+
+## {.center}
+
+Last year's team wrote a 14-page lessons-learned report.
+
+. . .
+
+Page 9 said: *test the stream at full load before sign-off.*
+
+. . .
+
+Nobody opened it. You know what happened at this year's rehearsal.
+
+*Following Larson & Gray, Ch. 14 and 16 [1]. Figures redrawn from the chapters or original. The conference's story and the games are original to this course.*
+
+## Today in one line
+
+**What you don't know about the place you're working in will hurt you.**
+
+. . .
+
+Chapter 14: your own past. Organizations finish projects and forget what they learned.
+
+. . .
+
+Chapter 16: someone else's present. Home-country habits walk into a foreign site and stop working.
+
+## Learning objectives · Chapter 14
+
+| LO | Topic |
+|---|---|
+| **LO 14-1** | Types of project closure |
+| **LO 14-2** | The challenges of closing out |
+| **LO 14-3** | The project audit |
+| **LO 14-4** | Retrospectives and lessons learned |
+| **LO 14-5** | Project management maturity |
+| **LO 14-6** | Team performance reviews |
+| **LO 14-7** | Individual performance reviews |
+
+## Learning objectives · Chapter 16
+
+| LO | Topic |
+|---|---|
+| **LO 16-1** | Environmental factors abroad |
+| **LO 16-2** | Selecting a foreign site |
+| **LO 16-3** | Cross-cultural issues |
+| **LO 16-4** | Culture shock |
+| **LO 16-5** | Selecting and preparing people |
+
+# LO 14-1 · Four ways a project ends
+
+::: {.aside}
+Following Larson & Gray, Ch. 14
+:::
+
+## Four endings
+
+<figure>
+<img src="../images/week15/closure-endings.svg" style="max-height:470px;width:auto;display:block;margin:0 auto" alt="Four cards: normal with a finish flag, premature with a half-baked cake, perpetual with an infinity loop, failed with a pulled plug.">
+</figure>
+
+::: {.aside}
+Original figure; the four types are Larson & Gray's, Ch. 14
+:::
+
+## Premature and perpetual
+
+*"Give it to me now, the way it is! I know we can sell a bazillion of these!"*
+
+. . .
+
+Early-entry profits are often illusory, and the risk is real. Senior management weighs it first.
+
+. . .
+
+**Perpetual**: the Strategic Defense Initiative, launched 1984, still working through its problems 30 years on. A scope nobody closed.
+
+## Game 1 · Name that ending
+
+1. A banking app ships without fraud detection "to hit the launch event"
+2. A campus portal in its fourth year of "just one more feature"
+3. A pilot plant that makes a \$2 product for \$3
+4. The conference rehearsal runs, the sponsor signs, the team moves on
+
+## Game 1 · Answers
+
+| Scenario | Ending |
+|---|---|
+| Bank app without fraud detection | **Premature** |
+| Portal in year four | **Perpetual** |
+| \$3 to make a \$2 product | **Failed** |
+| Rehearsal signed off | **Normal** |
+
+# LO 14-2 · The party's over
+
+::: {.aside}
+Following Larson & Gray, Ch. 14
+:::
+
+## Closure makes three things
+
+<figure>
+<img src="../images/week15/closure-deliverables.svg" style="max-height:380px;width:auto;display:block;margin:0 auto" alt="Project closure branches into wrap-up activities, project audit and performance evaluation.">
+</figure>
+
+::: {.aside}
+Redrawn from Larson & Gray, Ch. 14, Figure 14.1
+:::
+
+## Who's doing the dishes?
+
+<figure>
+<img src="../images/week15/closure-party.svg" style="max-height:420px;width:auto;display:block;margin:0 auto" alt="Team energy peaks at delivery and collapses just as closure work begins.">
+</figure>
+
+## Six wrap-up activities
+
+1. Customer **acceptance**
+2. **Shut down** resources and release them
+3. **Reassign** the team
+4. **Close accounts**; pay every bill
+5. **Deliver** to the customer
+6. The **final report**
+
+. . .
+
+Some checklists run past 100 items. Some firms hire specialists to close projects. Inside the firm they're called **terminators**.
+
+## Four practical rules
+
+**Set acceptance terms at the start.** Who trains the users? Is the last payment held back?
+
+. . .
+
+**Announce the ending early.** Ideally everyone's next assignment is ready when you finish.
+
+. . .
+
+**The paperwork outlives the project.** Invoices arrive late, and disputes need records.
+
+. . .
+
+**Celebrate.** Thank the team, and each person, even when the project fell short.
+
+# LO 14-3 · The audit
+
+::: {.aside}
+Following Larson & Gray, Ch. 14
+:::
+
+## Bigger than a status report
+
+A status report asks *how are we doing against plan?*
+
+. . .
+
+An audit asks why we picked this project, whether it still fits, whether the culture supports it, whether the team is staffed right, and what we learn.
+
+. . .
+
+**In-process** audits can still change course. **Post-project** audits ask whether the promised strategic benefits actually arrived.
+
+## The objective is not to prosecute
+
+1. Project issues, not who did what
+2. Reduce the threat to people being evaluated
+3. Mark data as verified or as opinion and hearsay
+4. Senior management backs it and opens the doors
+5. Learn from mistakes **and** successes
+6. Finish fast: about a week, a day or two for small projects
+
+::: {.aside}
+Guidelines after Larson & Gray, Ch. 14
+:::
+
+## The audit report
+
+| Part | What it does |
+|---|---|
+| Classification | Type, size, staff, technology level, strategic or support, so readers can find it |
+| Analysis | Scope, quality, cost and schedule against objectives, with the reasons |
+| Recommendations | Corrective actions |
+| Lessons learned | The part future teams say actually helped |
+
+# LO 14-4 · Retrospectives
+
+::: {.aside}
+Following Larson & Gray, Ch. 14
+:::
+
+## Three questions, anonymously
+
+<figure>
+<img src="../images/week15/retrospective.svg" style="max-height:400px;width:auto;display:block;margin:0 auto" alt="Three columns of sticky notes: what did we do well, what didn't we do well, what would we do differently.">
+</figure>
+
+::: {.aside}
+Questions from Larson & Gray, Ch. 14; sticky notes from the conference
+:::
+
+## Lessons that stick
+
+The "cc everyone" story: the team felt buried, and some members just deleted every HR email.
+
+. . .
+
+Lessons: plan who gets what information; check two months in whether it's working.
+
+. . .
+
+**Every lesson gets an owner.** **Every lesson goes where people can search for it.**
+
+. . .
+
+Low trust? Bring in a facilitator. First retrospective ever? Bring one anyway.
+
+## Game 2 · Retrospective on IMSE 456
+
+Consider your own experience.
+
+1. What has this course done well?
+2. What hasn't it done well?
+3. What should it do differently?
+
+. . .
+
+Choose one change to your study routine. How could you test it?
+
+# LO 14-5 · Maturity
+
+::: {.aside}
+Following Larson & Gray, Ch. 14
+:::
+
+## A staircase you can't skip
+
+<figure>
+<img src="../images/week15/maturity.svg" style="max-height:440px;width:auto;display:block;margin:0 auto" alt="Five steps from ad hoc to optimized, with 22, 19, 25 and 13 months to climb each.">
+</figure>
+
+::: {.aside}
+Redrawn from Larson & Gray, Ch. 14, Figure 14.2; timings from the Software Engineering Institute as cited there
+:::
+
+## You know you're at level…
+
+| Level | Tell-tale sign |
+|---|---|
+| 1 · Ad hoc | Projects exist because a senior manager said so |
+| 2 · Formal | WBS and scope statements, but quality inspected at the end |
+| 3 · Institutionalized | Templates, earned value, change control; audits only after a failure |
+| 4 · Managed | Portfolio, priority system, PMO; lessons used on the next project |
+| 5 · Optimized | Culture, not procedure, drives improvement |
+
+. . .
+
+Why so slow? Inertia, and no skipping. Teenagers can't skip adolescence by reading their parents' diaries.
+
+# LO 14-6, 14-7 · Reviews
+
+::: {.aside}
+Following Larson & Gray, Ch. 14
+:::
+
+## Three teams the scorecard can't tell apart
+
+A technical success whose members swore never to work together again.
+
+. . .
+
+A success where half the team burned out and left.
+
+. . .
+
+A "failure" that deserves applause for how far it got.
+
+. . .
+
+Time, cost and scope can't separate them. A team survey and a facilitated discussion can.
+
+## Who reviews you?
+
+| Structure | Appraiser |
+|---|---|
+| Functional | Area manager, perhaps asking the PM |
+| Balanced matrix | Both, jointly |
+| Project matrix or projectized | Project manager |
+
+. . .
+
+**360-degree feedback**: everyone your work touches, from managers and peers to subordinates and customers.
+
+# The lessons-learned document nobody read
+
+## The file
+
+`Conference_2025_LL_final_v3.pdf`, in a folder called *Archive*.
+
+. . .
+
+Page 9: *Fixed-price AV, acceptance tied to a full-load test. The 2025 stream failed at 180 viewers.*
+
+. . .
+
+Page 11: *Confirm the caterer's headcount deadline in writing. We paid for 60 uneaten lunches.*
+
+. . .
+
+This year: the stream failed at rehearsal, and the caterer invoiced 400 lunches for 342 attendees.
+
+## The case question
+
+The sponsor wants "a proper lessons-learned process" and a longer template.
+
+. . .
+
+Why did a good report change nothing? Diagnose it with the audit guidelines, the retrospective practices and the maturity model.
+
+. . .
+
+Design the process that puts page 9 in front of the AV buyer *before* the contract is signed: owner, location, trigger.
+
+. . .
+
+Write this year's three lessons, each with an owner and a trigger.
+
+# Part 2 · International projects
+
+## {.center}
+
+*"The principal benefit of living abroad is that it enables us to get glimpses of ourselves as others see us."*
+
+— Russell Ackoff, quoted at the opening of Larson & Gray, Ch. 16
+
+# LO 16-1 · At the border
+
+::: {.aside}
+Following Larson & Gray, Ch. 16
+:::
+
+## Six things change
+
+<figure>
+<img src="../images/week15/environment.svg" style="max-height:440px;width:auto;display:block;margin:0 auto" alt="Six factors around the project: legal and political, security, geography, economic, infrastructure, culture.">
+</figure>
+
+::: {.aside}
+Redrawn from Larson & Gray, Ch. 16, Figure 16.1; the short descriptions are ours
+:::
+
+## Week 7, with a passport
+
+A permit regime that changes after an election.
+
+A currency that moves 15% during the contract.
+
+A monsoon on your critical path.
+
+Power that fails twice a week.
+
+. . .
+
+Same tools: identify, assess, respond.
+
+# LO 16-2 · Picking the site
+
+::: {.aside}
+Following Larson & Gray, Ch. 16
+:::
+
+## Singapore, India or Ireland?
+
+<figure>
+<img src="../images/week15/site-matrix.svg" style="max-height:430px;width:auto;display:block;margin:0 auto" alt="Scores for Singapore, India and Ireland on six factors, totals 24, 19 and 29.">
+</figure>
+
+::: {.aside}
+Values from Larson & Gray, Ch. 16, Figure 16.2; shading and totals added
+:::
+
+## Game 3 · Make Singapore win
+
+Weight the six factors any way you like: Week 2's weighted scoring model.
+
+. . .
+
+Can Singapore's weighted total beat Ireland's?
+
+. . .
+
+Then change **one** score, the smallest change that makes the weights matter.
+
+## Game 3 · What happened
+
+Ireland ≥ Singapore on **every** factor. Singapore and India are **dominated**: no weights can save them.
+
+. . .
+
+The chapter credits product-to-market advantage with tipping the decision. Ireland never needed the tie-breaker.
+
+. . .
+
+A scoring matrix does real work only when no option dominates, when the weights decide.
+
+## A rounding to notice
+
+| Infrastructure | Transport | Workforce | Utilities | Telecom | Vendors | Average |
+|---|--:|--:|--:|--:|--:|--:|
+| Singapore | 5 | 4 | 5 | 5 | 4 | 4.6 |
+| India | 3 | 4 | 4 | 4 | 2 | 3.4 |
+| Ireland | 5 | 4 | 5 | 5 | 5 | 4.8 |
+
+. . .
+
+Singapore averages 4.6 here but scores 4 in the main matrix. Matrices hide judgment calls in their rounding.
+
+::: {.aside}
+Values from Larson & Gray, Ch. 16, Figure 16.3; averages added
+:::
+
+# LO 16-3 · Culture
+
+::: {.aside}
+Following Larson & Gray, Ch. 16
+:::
+
+## The optimum site on sacred ground
+
+Power, transport, river access, markets, housing: a perfect site for a fish-processing plant in West Africa.
+
+. . .
+
+Then, talking to local contractors before the bids went out: the ground was sacred, the place where the local gods lived.
+
+. . .
+
+No local worker would ever work there.
+
+. . .
+
+Compare Game 3: his matrix had no row for culture.
+
+## Three habits that travel badly
+
+**Parochialism**: the world seen only through your own eyes. *"The ugly American."*
+
+. . .
+
+**Ethnocentrism**: your way is superior; theirs is lazy or inefficient.
+
+. . .
+
+**Technology over people**: *"Americans are great at solving technical problems, but they tend to ignore the people factor."*
+
+## Relationship before business
+
+Trust comes from personal interaction, not credentials.
+
+. . .
+
+It may take five to eight meetings before managers will discuss business details.
+
+. . .
+
+Week 13's influence currencies, at a different exchange rate.
+
+# LO 16-4 · Culture shock
+
+::: {.aside}
+Following Larson & Gray, Ch. 16
+:::
+
+## A U, not a line
+
+<figure>
+<img src="../images/week15/culture-shock.svg" style="max-height:420px;width:auto;display:block;margin:0 auto" alt="A mood curve over months abroad: honeymoon, irritability and hostility, gradual adjustment, adaptation.">
+</figure>
+
+::: {.aside}
+Redrawn from Larson & Gray, Ch. 16, Figure 16.6
+:::
+
+## Plan for the dip
+
+Chiang Mai: thrilled in the first weeks; then no sleep, irritability, Thai whiskey and CNN at midnight.
+
+. . .
+
+The dip is predictable, so treat it as a risk.
+
+. . .
+
+Don't schedule your hardest negotiation for month three.
+
+# LO 16-5 · Choosing who goes
+
+::: {.aside}
+Following Larson & Gray, Ch. 16
+:::
+
+## Chosen for skill, so train for culture
+
+Screening looks at cross-cultural experience, health, language and heritage, sometimes with psychologists interviewing the family.
+
+. . .
+
+But the top reason people are sent is still technical skill. Training fills the gap.
+
+. . .
+
+The minimum: religion, dress, education, holidays, meals, family life, business protocol, etiquette, equal opportunity.
+
+## One sentence for the week
+
+Find out before you start: from your own archive when you close a project, and from your hosts when you cross a border.
+## Individual practice
+
+[Studio 15](../labs/lab-15.qmd) includes the TA video and a separate case. Work through that case on your own before comparing your answer with AI.
+
+## Sources
+
+1. Larson, E. W., & Gray, C. F. *Project Management: The Managerial Process*, 2024 Release. McGraw Hill. Chapters 14 and 16.
+2. Software Engineering Institute. *CMMI*. Carnegie Mellon University.
+3. PMI (2017). *PMBOK Guide* (6th ed.), Section 4.7.
+4. PMI. *OPM3*.
+5. Hofstede, G. (2001). *Culture's Consequences* (2nd ed.). Sage.
+6. Oberg, K. (1960). Cultural shock. *Practical Anthropology*, 7.
+
+The conference's story, the games and the case are original to these course materials.
